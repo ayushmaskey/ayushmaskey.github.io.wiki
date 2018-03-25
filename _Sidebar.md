@@ -1,7 +1,7 @@
 # Table of content
  * Ubuntu
-   * [Ubuntu Installation](./ubuntu_install.md)
-   * [Ubuntu Commands](./ubuntu_cmd.md)
+   * [Ubuntu Installation](ubuntu_install.md)
+   * [Ubuntu Commands](ubuntu_cmd.md)
  * Python
    * [python basic](./py_basics.md)
    * [Sequences - list, dict, string...](./py_sequences.md)
