@@ -224,5 +224,12 @@ PREPROC_RULE_PATH
 ```
 
 
+## [apache]
+
+## [my-sql]
+* [mysql turing](https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning)
+* my sql / db server: table 'securityonion.db.sancp does not exisits
+* /etc/nsm/server-eth0/sensor.conf --> enable PRADS for mysql
+
 
 

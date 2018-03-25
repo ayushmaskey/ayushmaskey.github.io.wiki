@@ -34,23 +34,23 @@
  * [Certified Ethical Hacking](Certified Ethical Hacking)
 
 ## Certified Ethical Hacker ##
-  * [foot printing and reconnaissance](ceh_2_foorprinting) 
-  * [scanning networks](ceh_3_network_scanning)
-  * [enumeration](ceh_4_enumeration)
-  * [System Hacking](ceh_5_system_hacking)
-  * [Malware Threats](ceh_6_malware_threat)
-  * [Sniffing](ceh_7_sniffing)
-  * [Social Engineering](ceh_8_social_engineering)
-  * [Denial-of-Service](ceh_9_denial_of_service)
-  * [Session Hijacking](ceh_10_session_hijacking)
-  * [Hacking Webservers](ceh_11_hacking_webserver)
-  * [Hacking Web Application](ceh_12_hacking_web_applications)
-  * [SQL Injection](ceh_13_sql_injection)
-  * [Hacking Wireless Networks](ceh_14_hacking_wireless_networks)
-  * [Hacking Mobile Platforms](ceh_15_hacking_mobile_platforms)
-  * [Evading IDS, Firewalls, and Honeypots](ceh_16_evading_ids_firewall_honeypots)
-  * [Cloud Computing](ceh_17_cloud_computing)
-  * [Cryptography](ceh_18_cryptography)
+ * [foot printing and reconnaissance](ceh_2_foorprinting) 
+ * [scanning networks](ceh_3_network_scanning)
+ * [enumeration](ceh_4_enumeration)
+ * [System Hacking](ceh_5_system_hacking)
+ * [Malware Threats](ceh_6_malware_threat)
+ * [Sniffing](ceh_7_sniffing)
+ * [Social Engineering](ceh_8_social_engineering)
+ * [Denial-of-Service](ceh_9_denial_of_service)
+ * [Session Hijacking](ceh_10_session_hijacking)
+ * [Hacking Webservers](ceh_11_hacking_webserver)
+ * [Hacking Web Application](ceh_12_hacking_web_applications)
+ * [SQL Injection](ceh_13_sql_injection)
+ * [Hacking Wireless Networks](ceh_14_hacking_wireless_networks)
+ * [Hacking Mobile Platforms](ceh_15_hacking_mobile_platforms)
+ * [Evading IDS, Firewalls, and Honeypots](ceh_16_evading_ids_firewall_honeypots)
+ * [Cloud Computing](ceh_17_cloud_computing)
+ * [Cryptography](ceh_18_cryptography)
 
 ## Python ##
  * [python basic](py_basics)
@@ -62,6 +62,8 @@
  * Libraries
    * [pyperclip](py_lib_pyperclip)
    * [reading and writing files](py_io)
+
+
 ## Security Onion ##
  * [TODO](so_todo)
  * [Security Onion Overview](so_security_onion_overview)
@@ -92,10 +94,5 @@
 
 
 
-## [apache]
 
-## [my-sql]
-* [mysql turing](https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning)
-* my sql / db server: table 'securityonion.db.sancp does not exisits
-* /etc/nsm/server-eth0/sensor.conf --> enable PRADS for mysql
 
