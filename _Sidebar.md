@@ -31,10 +31,10 @@
    * [sql server](db_sql_server)
  * Warehouse
    * [schema](warehouse_schema)
- * [Certified Ethical Hacking][Certified Ethical Hacking]
+ * [Certified Ethical Hacking](_Sidebar#Certified-Ethical-Hacking)
 
 ## Certified Ethical Hacker ##
- * [foot printing and reconnaissance](ceh_2_foorprinting) 
+ * [foot printing and reconnaissance](ceh_2_footprinting) 
  * [scanning networks](ceh_3_network_scanning)
  * [enumeration](ceh_4_enumeration)
  * [System Hacking](ceh_5_system_hacking)
