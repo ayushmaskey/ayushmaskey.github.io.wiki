@@ -59,3 +59,38 @@
    * [Cloud Computing](ceh_17_cloud_computing)
    * [Cryptography](ceh_18_cryptography)
 
+## Security Onion ##
+ * [TODO](so_todo)
+ * [Security Onion Overview](so_security_onion_overview)
+   * [Seurity Onion Cmd](so_security_onion_cmd)
+   * [security onion wiki](so_wiki_topics)
+ * [ELK](so_elk)
+   * [Elastic Tutorial](so_elasticsearch_tut)
+   * [Elastic 24hour](so_elasticsearch_24hour)
+   * [Elastic DSL](so_elasticsearch_dsl)
+   * [Elastic py](so_elasticsearch_ps)
+ * [Kibana](so_kibana_search)
+ * [Logstash](so_logstash)
+ * [bro](so_bro)
+ * [Snort](so_snort)
+ * [sguil](so_sguil)
+ * [squert](so_squert)
+ * [netsniff-ng](so_netsniff-ng)
+ * [ossec](so_ossec)
+ * [cif](so_cif)
+ * [beat](so_beat)
+   * [Window Events](so_windows_events)
+ * [banyard](so_banyard)
+ * [pulled pork](so_pulled_pork)
+ * [pf ring](so_pf_ring)
+ * [CapMe](so_capme.me)
+ * [apache](#apache)
+ * [my-sql](#my-sql)
+
+## [apache]
+
+## [my-sql]
+* [mysql turing](https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning)
+* my sql / db server: table 'securityonion.db.sancp does not exisits
+* /etc/nsm/server-eth0/sensor.conf --> enable PRADS for mysql
+
