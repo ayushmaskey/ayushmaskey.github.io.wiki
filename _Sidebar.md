@@ -29,7 +29,7 @@
  * IDE shortcuts
    * [Intellij](ide_intellij_shortcut)
    * [Sublime](ide_sublime_shortcut)
- * [Security Onion](so_toc)
+ * [Security Onion](#security-onion)
  * Systems Admin
    * [VM](sysadmin_vm)
    * [sharepoiint](sysadmin_sharepoint)
