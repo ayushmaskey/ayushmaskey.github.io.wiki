@@ -31,7 +31,7 @@
    * [sql server](db_sql_server)
  * Warehouse
    * [schema](warehouse_schema)
- * [Certified Ethical Hacking](Certified Ethical Hacking)
+ * [Certified Ethical Hacking][Certified Ethical Hacking]
 
 ## Certified Ethical Hacker ##
  * [foot printing and reconnaissance](ceh_2_foorprinting) 
