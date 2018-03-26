@@ -10,5 +10,10 @@ categorize sguil events
 * rdp to so box
   * [freeNX](https://github.com/Security-Onion-Solutions/security-onion/wiki/FreeNX) or [xrdp](http://www.xrdp.org/) ```bash sudo apt-get install xrdp```
 
+* verify port 43 is open for domainstats whois lookups
 
-
+* beats 
+figure out 
+IIS logs
+SQL logs
+delete from iptables dockers

@@ -22,7 +22,12 @@ Commands
 * $location `/usr/share/securityonion/sosetup.conf`
 * make a copy before ending `cp $location ~ && nano ~/sosetup.conf`
 * another option ` sosetup -w ~/sosetup.conf ` and answer questions
-* testing / running setup ` sudo sosetup -f ~/sosetup.conf ` 
+* testing / running setup ` sudo sosetup -f ~/sosetup.conf `
+* elastic
+  * download `sudo apt install securityonion-elastic`
+  * configure `sudo so-elastic-configure` 
+    * create docker network `so-elastic-net`
+    * 
 
 
 ## services
@@ -31,7 +36,7 @@ Commands
 
 * all services
 ```bash
-sudo services nsm status
+sudo service nsm status
 sudo service nsm start | stop | restart
 ```
 
@@ -59,6 +64,20 @@ sudo nsm_sensor_ps-stop --only-bro
 * snort_agent-1
 * snort-1
 * banyard2-1
+
+
+## docker containers 
+* restart all containers `sudo so-elastic-restart | stop | start | status`
+
+```bash
+so-curator
+so-elastalert
+so-kibana
+so-logstash
+so-elasticsearch
+so-domainstats
+so-freqserver 
+```
 
 ## config
 
@@ -143,17 +162,6 @@ sudo apt-get dist-upgrade
 ## [alerts](https://github.com/Security-Onion-Solutions/security-onion/wiki/ManagingAlerts)
 
 
-## docker containers 
-```bash
-so-curator
-so-elastalert
-so-kibana
-so-logstash
-so-elasticsearch
-so-domainstats
-so-freqserver 
-```
-
 
 ## tools
 * kibana `https://localhost/apt/kibana`
@@ -162,38 +170,104 @@ so-freqserver
 * es indices `curl 'localhost:9200/_cat/indices?v'`
 
 
+## [useful files](https://github.com/Security-Onion-Solutions/security-onion/wiki/Cheat-Sheet)
 
-## [config files](https://github.com/Security-Onion-Solutions/security-onion/wiki/Cheat-Sheet)
+* bro             `/opt/bro`       `/nsm/bro`
+  * bro config    `/opt/bro/etc`
+  * bro policy    `/opt/bro/share/bro/site/local.bro`
+  * bro (errors)  `/nsm/bro/logs/current/stderr.log`
+  * bro (archive) `/nsm/bro/logs/yyyy-mm-dd`
+  * bro (current) `/nsm/bro/logs/current`
+  * bro extracted `/nsm/bro/extracted`
+
+* sensor `/etc/nsm/<host-eth0>/sensor.conf`
+  * sensor `/var/log/nsm/<host-eth0>/snort0-n.log, banyard2-n.log, netsniff-ng.log`
+  * packets from netsniff-ng `/nsm/sensor_data/<host-eth0>/dailylogs`
+  * alerts `/nsm/sensor_data/<host-eth0>`
+
+* snort     `/etc/nsm/<host-eth0>/snort.conf` 
+  * changes `ipvar EXTERNAL_NET !$HOME_NET`
+  * `/nsm/sensor_data/<host-eth0>/`
+
+* syslog-ng `/etc/syslog-ng/syslog-ng.conf`
+
+* ossec `/var/ossec/etc/ossec.conf`
+  * ossec `/var/ossec/logs/ossec.log`
+  * `/var/ossec/logs/archive/`
+  * `/var/ossec/logs/alert/`
+
+* squil `/etc/nsm/securityonion/sguid.conf`
+  * squil email `/etc/nsm/securityonion/sguid.email`
+
+* pulled pork `/etc/nsm/pulledpork/pulledpork.conf`
+
+
 
 * general `/etc/nsm/securityonion.conf`
-* sensor `/etc/nsm/<host-eth0>/sensor.conf`
+
 ```bash
 grep ENABLED /etc/nsm/server-eth0/sensor.conf
 disable PRADS, PADS and sancp and http_agent just coz
 ```
 * maintenance `/etc/cron.d/`
-* snort `/etc/nsm/<host-eth0>/snort.conf` `ipvar EXTERNAL_NET !$HOME_NET`
-* bro `/opt/bro`
-  * bro config `/opt/bro/etc`
-  * bro policy `/opt/bro/share/bro/site/local.bro`
-* syslog-ng `/etc/syslog-ng/syslog-ng.conf`
-* ossec `/var/ossec/etc/ossec.conf`
-* squil `/etc/nsm/securityonion/sguid.conf`
-  * squil email `/etc/nsm/securityonion/sguid.email`
-* pulled pork `/etc/nsm/pulledpork/pulledpork.conf`
+
+* elasticSearch
+  * `/opt/elastic/src/etc/elasticsearch/log4j2.properties` -> `/etc/elasticsearch/log4j2.properties`
+  * `/etc/elasticsearch/elasticsearch.yml` -> `/etc/elasticsearch/elasticsearch.yml.bak`
+  * `/opt/elastic/src//etc/elasticsearch/elasticsearch.yml` -> `/etc/elasticsearch/elasticsearch.yml`
+
+* kibana
+  * `/opt/elastic/src/etc/kibana/kibana.yml` -> `/etc/kibana/kibana.yml`
+
+* logstash
+  * `/opt/elastic/src/configfiles/*.conf` --> `/etc/logstash/conf.d.available/*.conf`
+  * config: `/etc/logstash/logstash.yml`
+  * config: `/etc/nsm.securityonion.conf` --> `LOGSTSASH_OPTIONS`
+  * custom parsing: `/etc/logstash/custom`--> `/etc/logstash/conf.d`
+  * mapping template: `/etc/logstash`
+     `logstash-template.json` applies to `logstash-*` indices
+     `beats-template.json` applies to `logstash-beats-*` indices
+  * verify templates are loaded `curl localhost:9200/_template/logstash?pretty`
+  * logging file config: `/etc/logstash/log4js.properties`
+     * log files roll over daily
+     * delete after 7 days
+  * log: `/var/log/logstash/logstash.log`
+
+
+* curator
+  * config: `/opt/elastic/src/etc/curator/config/*.yml` --> `/etc/curator/config/*.yml`
+  * config: `/etc/nsm/securityonion.conf`
+  * log: `/var/log/curator/curator.log`
+  * jobs (every min): `/etc/cron.d/`
+
+* domainstat 
+  * config; `/etc/nsm/securityonion.conf`
+  * logs: `/var/log/domain_stats/`
+  * jobs: `/etc/cron.d/domainstats`
+  * kibana: dashboard --> "DNS- Baby Domain Requests"
+
+* elastAlert
+  * config: `/opt/elastic/src/etc/elastalert/rules\*.yml` --> `/etc/elastalert/rules/*.yml`
+  * rules: `/etc/elastalert/rules`
+  * log `/var/log/elastalert/elastalert_stderr.log`
+
+* freqServer
+ * logs: `/var/log/freq_server/`
+ * Kibana: Dashboard --> "DNS - Highest registered domain frequency analysis"
+		--> "* frequency analysis"
+
 * something `/nsm/administration.conf`
 
+
+
 ## log files
-* bro `/nsm/bro/logs/current/stderr.log`
-* ossec `/var/ossec/logs/ossec.log`
-* sensor `/var/log/nsm/<host-eth0>/snort0-n.log, banyard2-n.log, netsniff-ng.log`
+
+
+
 
 ## data
-* packets `/nsm/sensor_data/<host-eth0>/dailylogs`
-* alerts `/nsm/sensor_data/<host-eth0>`
-* bro (archive) `/nsm/bro/logs/yyyy-mm-dd`
-* bro (current) `/nsm/bro/logs/current`
-* bro extracted files `/nsm/bro/extracted`
+
+
 
 ## rules 
 * IDS (downloaded) `/etc/nsm/rules/downloaded.rules`

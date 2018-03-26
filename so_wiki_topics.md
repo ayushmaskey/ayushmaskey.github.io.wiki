@@ -28,7 +28,7 @@
 *   [Conference](https://github.com/Security-Onion-Solutions/security-onion/wiki/Conference)
 *   [ConnectingtoSguil](https://github.com/Security-Onion-Solutions/security-onion/wiki/ConnectingtoSguil)
 *   [CriticalStackIntelClient](https://github.com/Security-Onion-Solutions/security-onion/wiki/CriticalStackIntelClient)
-*   [Curator](https://github.com/Security-Onion-Solutions/security-onion/wiki/Curator)
+*   ~~[Curator](https://github.com/Security-Onion-Solutions/security-onion/wiki/Curator)~~
 *   ~~[CustomELSAParsers](https://github.com/Security-Onion-Solutions/security-onion/wiki/CustomELSAParsers)~~
 *   [CyberChef](https://github.com/Security-Onion-Solutions/security-onion/wiki/CyberChef)
 *   [Data Fields](https://github.com/Security-Onion-Solutions/security-onion/wiki/Data-Fields)
@@ -37,8 +37,8 @@
 *   [DisablingProcesses](https://github.com/Security-Onion-Solutions/security-onion/wiki/DisablingProcesses)
 *   [DNSAnomalyDetection](https://github.com/Security-Onion-Solutions/security-onion/wiki/DNSAnomalyDetection)
 *   [Docker](https://github.com/Security-Onion-Solutions/security-onion/wiki/Docker)
-*   [DomainStats](https://github.com/Security-Onion-Solutions/security-onion/wiki/DomainStats)
-*   [ElastAlert](https://github.com/Security-Onion-Solutions/security-onion/wiki/ElastAlert)
+*   ~~[DomainStats](https://github.com/Security-Onion-Solutions/security-onion/wiki/DomainStats)~~
+*   ~~[ElastAlert](https://github.com/Security-Onion-Solutions/security-onion/wiki/ElastAlert)~~
 *   [Elastalert Fields](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastalert-Fields)
 *   [Elastic](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic)
 *   [Elastic Alpha to Beta](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Alpha-to-Beta)
@@ -57,7 +57,7 @@
 *   ~~[Firewall](https://github.com/Security-Onion-Solutions/security-onion/wiki/Firewall)~~
 *   ~~[Firewall old](https://github.com/Security-Onion-Solutions/security-onion/wiki/Firewall-old)~~
 *   [FreeNX](https://github.com/Security-Onion-Solutions/security-onion/wiki/FreeNX)
-*   [FreqServer](https://github.com/Security-Onion-Solutions/security-onion/wiki/FreqServer)
+*   ~~[FreqServer](https://github.com/Security-Onion-Solutions/security-onion/wiki/FreqServer)~~
 *   [Full Packet Capture](https://github.com/Security-Onion-Solutions/security-onion/wiki/Full-Packet-Capture)
 *   [GRR](https://github.com/Security-Onion-Solutions/security-onion/wiki/GRR)
 *   ~~[Hardware](https://github.com/Security-Onion-Solutions/security-onion/wiki/Hardware)~~
@@ -72,7 +72,7 @@
 *   [IntroductionWalkthrough](https://github.com/Security-Onion-Solutions/security-onion/wiki/IntroductionWalkthrough)
 *   [Kibana](https://github.com/Security-Onion-Solutions/security-onion/wiki/Kibana)
 *   [Links](https://github.com/Security-Onion-Solutions/security-onion/wiki/Links)
-*   [Logstash](https://github.com/Security-Onion-Solutions/security-onion/wiki/Logstash)
+*   ~~[Logstash](https://github.com/Security-Onion-Solutions/security-onion/wiki/Logstash)~~
 *   [MailingLists](https://github.com/Security-Onion-Solutions/security-onion/wiki/MailingLists)
 *   [ManagingAlerts](https://github.com/Security-Onion-Solutions/security-onion/wiki/ManagingAlerts)
 *   [MetaPackages](https://github.com/Security-Onion-Solutions/security-onion/wiki/MetaPackages)

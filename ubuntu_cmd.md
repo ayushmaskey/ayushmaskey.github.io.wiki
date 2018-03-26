@@ -244,6 +244,9 @@ evince "pdfFileName.pdf"
 libreoffice "fileName.doc .pptx .xls"
 ```
 
+**tail** 
+* print last 10 lines of file `sudo tail -f /etc/logstash/logstash.log`
+
 ## vim
 ```vim fileName```
 
