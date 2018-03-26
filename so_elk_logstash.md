@@ -31,7 +31,13 @@
 * logstash (output in master) --> Redis --> logstash (input in storage)
 * if Kibana dont see it check [redis queue](https://github.com/Security-Onion-Solutions/security-onion/wiki/Redis#queue)
 
-## Data fields
+## [Data fields](https://github.com/Security-Onion-Solutions/security-onion/wiki/Data-Fields)
+* logstash processes bro logs, IDS alerts etc
+* formats those data into many different data fields
+* uses `/etc/logstash/logstash-template.json` and `/etc/logstash/beats-template.json`
 
+[ElastAlert fields](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastalert-Fields)
 
+[Alert Data fields](https://github.com/Security-Onion-Solutions/security-onion/wiki/Alert-Data-Fields)
 
+[Bro](https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro-Fields)

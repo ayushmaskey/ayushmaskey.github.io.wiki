@@ -1,5 +1,10 @@
 
-https://elk-docker.readthedocs.io/
+[onion es left](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elasticsearch)
+* Shards
+* distributed
+
+
+[doc](https://elk-docker.readthedocs.io/)
 
 # config
   * ram - atleast 4gb to docker

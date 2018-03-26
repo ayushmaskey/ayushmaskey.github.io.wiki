@@ -19,8 +19,9 @@
    * [Seurity Onion Cmd](so_security_onion_cmd)
    * [security onion wiki](so_wiki_topics)
  * Elastic Stack
-   * [Elastic](so_elk_elastic) 
-   * [Kibana](so_elk_kibana_search)
+   * [Elastic](so_elk_elasticsearch) 
+   * [Kibana](so_elk_kibana)
+     * [timelion](so_elk_kibana_timelion)
    * [Logstash](so_elk_logstash)
    * [Curator](so_elk_curator)
    * [DomainStats](so_elk_domainstats)

@@ -9,9 +9,22 @@ Commands
   * [update](#update)
   * [docker containers](#docker-containers)
   * [tools](#tools)
-  * [config files](#config-files)
-  * [log files](#log-files)
-  * [data](#data)
+  * [useful files](#useful-files)
+    * [bro](#bro)
+    * [sensor](#sensor)
+    * [snort](#snort)
+    * [syslog-ng](#syslog-ng)
+    * [ossec](#ossec)
+    * [sguil](#sguid)
+    * [pulled pork](#pulled-pork)
+    * [elasticSearch](#elasticsearch)
+    * [kibana](#kibana)
+    * [logstash](#logstash)
+    * [curator](#curator)
+    * [DomainStat](#domainstat)
+    * [ElastAlert](#elastalert)
+    * [FreqServer](#freqserver)
+    * [indices](#indices)
   * [rules](#rules)
   * [alerts](#alerts)
 
@@ -159,8 +172,6 @@ sudo apt-get dist-upgrade
 * if snort fails after update `sudo apt-get install --reinstall securityonion-pfring-module`
 
 
-## [alerts](https://github.com/Security-Onion-Solutions/security-onion/wiki/ManagingAlerts)
-
 
 
 ## tools
@@ -172,7 +183,8 @@ sudo apt-get dist-upgrade
 
 ## [useful files](https://github.com/Security-Onion-Solutions/security-onion/wiki/Cheat-Sheet)
 
-* bro             `/opt/bro`       `/nsm/bro`
+### bro             
+`/opt/bro`       `/nsm/bro`
   * bro config    `/opt/bro/etc`
   * bro policy    `/opt/bro/share/bro/site/local.bro`
   * bro (errors)  `/nsm/bro/logs/current/stderr.log`
@@ -180,46 +192,69 @@ sudo apt-get dist-upgrade
   * bro (current) `/nsm/bro/logs/current`
   * bro extracted `/nsm/bro/extracted`
 
-* sensor `/etc/nsm/<host-eth0>/sensor.conf`
+### sensor 
+`/etc/nsm/<host-eth0>/sensor.conf`
   * sensor `/var/log/nsm/<host-eth0>/snort0-n.log, banyard2-n.log, netsniff-ng.log`
   * packets from netsniff-ng `/nsm/sensor_data/<host-eth0>/dailylogs`
   * alerts `/nsm/sensor_data/<host-eth0>`
 
-* snort     `/etc/nsm/<host-eth0>/snort.conf` 
+```bash
+grep ENABLED /etc/nsm/<host-eth0>/sensor.conf
+disable PRADS, PADS and sancp and http_agent --> just coz
+```
+
+### snort     
+`/etc/nsm/<host-eth0>/snort.conf` 
   * changes `ipvar EXTERNAL_NET !$HOME_NET`
   * `/nsm/sensor_data/<host-eth0>/`
 
-* syslog-ng `/etc/syslog-ng/syslog-ng.conf`
+### syslog-ng 
+`/etc/syslog-ng/syslog-ng.conf`
 
-* ossec `/var/ossec/etc/ossec.conf`
+### ossec 
+`/var/ossec/etc/ossec.conf`
   * ossec `/var/ossec/logs/ossec.log`
   * `/var/ossec/logs/archive/`
   * `/var/ossec/logs/alert/`
 
-* squil `/etc/nsm/securityonion/sguid.conf`
-  * squil email `/etc/nsm/securityonion/sguid.email`
+### sguil 
+`/etc/nsm/securityonion/sguid.conf`
+  * sguil email `/etc/nsm/securityonion/sguid.email`
 
-* pulled pork `/etc/nsm/pulledpork/pulledpork.conf`
+### pulled pork 
+`/etc/nsm/pulledpork/pulledpork.conf`
 
 
-
-* general `/etc/nsm/securityonion.conf`
-
-```bash
-grep ENABLED /etc/nsm/server-eth0/sensor.conf
-disable PRADS, PADS and sancp and http_agent just coz
-```
 * maintenance `/etc/cron.d/`
 
-* elasticSearch
-  * `/opt/elastic/src/etc/elasticsearch/log4j2.properties` -> `/etc/elasticsearch/log4j2.properties`
+### elasticSearch
   * `/etc/elasticsearch/elasticsearch.yml` -> `/etc/elasticsearch/elasticsearch.yml.bak`
   * `/opt/elastic/src//etc/elasticsearch/elasticsearch.yml` -> `/etc/elasticsearch/elasticsearch.yml`
+  * shards: `curl localhost:9200/_cat/shards`
+     * 5 lines before and after settings
+	`grep -i setting /etc/logstash/logstash-template.json -A 5 -B 5`
+	* `number_of_shards`
+  * config: `/etc/elasticsearch`
+  * config: `/etc/nsm.securityonion.conf` --> `ELASTICSEARCH_HEAP`
+  * increase field limit - only to this index
+	`curl -XPUT -H'Content-Type: application/json' localhost:9200/logstash-syslog-*/_settings -d'{ "index.mapping.total_fields.limit": 2000 }'`
+  * logs: `/var/log/elasticsearch`
+  * logging config: `/opt/elastic/src/etc/elasticsearch/log4j2.properties` -> `/etc/elasticsearch/log4j2.properties` 
+  * data: `/nsm/elasticsearch`
 
-* kibana
+
+### kibana
   * `/opt/elastic/src/etc/kibana/kibana.yml` -> `/etc/kibana/kibana.yml`
+  * config: `/etc/kibana`
+  * config: `/etc/nsm.securityonion.conf`
+  * logs: `/var/log/kibana`
+  * new plugin - kbn_network
+     `sudo mkdir -p /nsm/kibana/plugins`
+     `wget -qO- https://github.com/dlumbrer/kbn_network/releases/download/6.0.X-1/network_vis.tar.gz | sudo tar xvz -C /nsm/kibana/plugins`
+     `sudo sed -i 's|KIBANA_OPTIONS=""|KIBANA_OPTIONS="--volume /nsm/kibana/plugins:/usr/share/kibana/plugins:ro"|g' /etc/nsm/securityonion.conf`
+     `sudo docker stop so-kibana && sudo docker rm so-kibana && sudo so-elastic-start-kibana`
 
-* logstash
+### logstash
   * `/opt/elastic/src/configfiles/*.conf` --> `/etc/logstash/conf.d.available/*.conf`
   * config: `/etc/logstash/logstash.yml`
   * config: `/etc/nsm.securityonion.conf` --> `LOGSTSASH_OPTIONS`
@@ -233,39 +268,37 @@ disable PRADS, PADS and sancp and http_agent just coz
      * delete after 7 days
   * log: `/var/log/logstash/logstash.log`
 
-
-* curator
+### curator
   * config: `/opt/elastic/src/etc/curator/config/*.yml` --> `/etc/curator/config/*.yml`
   * config: `/etc/nsm/securityonion.conf`
   * log: `/var/log/curator/curator.log`
   * jobs (every min): `/etc/cron.d/`
 
-* domainstat 
+### domainstat 
   * config; `/etc/nsm/securityonion.conf`
   * logs: `/var/log/domain_stats/`
   * jobs: `/etc/cron.d/domainstats`
   * kibana: dashboard --> "DNS- Baby Domain Requests"
 
-* elastAlert
+### elastAlert
   * config: `/opt/elastic/src/etc/elastalert/rules\*.yml` --> `/etc/elastalert/rules/*.yml`
   * rules: `/etc/elastalert/rules`
   * log `/var/log/elastalert/elastalert_stderr.log`
 
-* freqServer
+### freqServer
  * logs: `/var/log/freq_server/`
  * Kibana: Dashboard --> "DNS - Highest registered domain frequency analysis"
 		--> "* frequency analysis"
 
+### indices
+  * ElastAlert: `index: *:elastalert_status`
+  * Alert Data: `type:snort` `/etc/logstash/conf.d/1033_preprocess_snort.conf`
+  * bro
+    * `type: bro_conn` `/etc/logstash/conf.d/1100_preprocess_bro_conn.conf`
+    * `type: bro_*` `/etc/logstash/conf.d/*.conf`
+
 * something `/nsm/administration.conf`
 
-
-
-## log files
-
-
-
-
-## data
 
 
 
@@ -285,18 +318,8 @@ PREPROC_RULE_PATH
 
 
 
-* ELK
-```bash
-/etc/kibana/kibana.yml
 
-/opt/elastic/src/etc/kibana
-/opt/elastic/src/configfiles
-/opt/elastic/src/etc/elastalert/rules
-/opt/elastic/src/etc/curator/config
-
-/etc/logstash
-```
-
+## [alerts](https://github.com/Security-Onion-Solutions/security-onion/wiki/ManagingAlerts)
 
 ## [apache]
 
