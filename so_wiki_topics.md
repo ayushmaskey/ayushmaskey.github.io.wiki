@@ -14,7 +14,7 @@
 *   ~~[Architecture](https://github.com/Security-Onion-Solutions/security-onion/wiki/Architecture)~~
 *   ~~[Automating Setup](https://github.com/Security-Onion-Solutions/security-onion/wiki/Automating-Setup)~~
 *   [Autoruns](https://github.com/Security-Onion-Solutions/security-onion/wiki/Autoruns)
-*   [Beats](https://github.com/Security-Onion-Solutions/security-onion/wiki/Beats)
+*   ~~[Beats](https://github.com/Security-Onion-Solutions/security-onion/wiki/Beats)~~
 *   [Best Practices](https://github.com/Security-Onion-Solutions/security-onion/wiki/Best-Practices)
 *   [BPF](https://github.com/Security-Onion-Solutions/security-onion/wiki/BPF)
 *   [BPF10](https://github.com/Security-Onion-Solutions/security-onion/wiki/BPF10)
@@ -33,14 +33,14 @@
 *   [CyberChef](https://github.com/Security-Onion-Solutions/security-onion/wiki/CyberChef)
 *   ~~[Data Fields](https://github.com/Security-Onion-Solutions/security-onion/wiki/Data-Fields)~~
 *   [DeployingNtopng](https://github.com/Security-Onion-Solutions/security-onion/wiki/DeployingNtopng)
-*   [DirectoryStructure](https://github.com/Security-Onion-Solutions/security-onion/wiki/DirectoryStructure)
+*   ~~[DirectoryStructure](https://github.com/Security-Onion-Solutions/security-onion/wiki/DirectoryStructure)~~
 *   [DisablingProcesses](https://github.com/Security-Onion-Solutions/security-onion/wiki/DisablingProcesses)
 *   [DNSAnomalyDetection](https://github.com/Security-Onion-Solutions/security-onion/wiki/DNSAnomalyDetection)
 *   [Docker](https://github.com/Security-Onion-Solutions/security-onion/wiki/Docker)
 *   ~~[DomainStats](https://github.com/Security-Onion-Solutions/security-onion/wiki/DomainStats)~~
 *   ~~[ElastAlert](https://github.com/Security-Onion-Solutions/security-onion/wiki/ElastAlert)~~
 *   ~~[Elastalert Fields](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastalert-Fields)~~
-*   [Elastic](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic)
+*   ~~[Elastic](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic)~~
 *   [Elastic Alpha to Beta](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Alpha-to-Beta)
 *   [Elastic Architecture](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture)
 *   [Elastic RC1](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-RC1)
@@ -48,7 +48,7 @@
 *   [Elastic RC3](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-RC3)
 *   [Elastic RC4](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-RC4)
 *   ~~[Elasticsearch](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elasticsearch)~~
-*  ~~ [ELSA](https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA)~~
+*  ~~[ELSA](https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA)~~
 *   ~~[ELSA to Elastic](https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA-to-Elastic)~~
 *   ~~[ELSAQueryTips](https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSAQueryTips)~~
 *   [Email](https://github.com/Security-Onion-Solutions/security-onion/wiki/Email)
@@ -67,7 +67,7 @@
 *   ~~[HWE](https://github.com/Security-Onion-Solutions/security-onion/wiki/HWE)~~
 *   [ICMP Anomaly Detection](https://github.com/Security-Onion-Solutions/security-onion/wiki/ICMP-Anomaly-Detection)
 *   ~~[Installation](https://github.com/Security-Onion-Solutions/security-onion/wiki/Installation)~~
-*   [InstallingOnUbuntu](https://github.com/Security-Onion-Solutions/security-onion/wiki/InstallingOnUbuntu)
+*   ~~[InstallingOnUbuntu](https://github.com/Security-Onion-Solutions/security-onion/wiki/InstallingOnUbuntu)~~
 *  ~~[IntroductionToSecurityOnion](https://github.com/Security-Onion-Solutions/security-onion/wiki/IntroductionToSecurityOnion)~~
 *   [IntroductionWalkthrough](https://github.com/Security-Onion-Solutions/security-onion/wiki/IntroductionWalkthrough)
 *   ~~[Kibana](https://github.com/Security-Onion-Solutions/security-onion/wiki/Kibana)~~
@@ -111,12 +111,12 @@
 *   [Snort](https://github.com/Security-Onion-Solutions/security-onion/wiki/Snort)
 *   [so import pcap](https://github.com/Security-Onion-Solutions/security-onion/wiki/so-import-pcap)
 *   [Squert](https://github.com/Security-Onion-Solutions/security-onion/wiki/Squert)
-*   [SSH](https://github.com/Security-Onion-Solutions/security-onion/wiki/SSH)
+*   ~~[SSH](https://github.com/Security-Onion-Solutions/security-onion/wiki/SSH)~~
 *   [Support](https://github.com/Security-Onion-Solutions/security-onion/wiki/Support)
-*   [Suricata](https://github.com/Security-Onion-Solutions/security-onion/wiki/Suricata)
+*   ~~[Suricata](https://github.com/Security-Onion-Solutions/security-onion/wiki/Suricata)~~
 *   [Syslog](https://github.com/Security-Onion-Solutions/security-onion/wiki/Syslog)
 *   [Sysmon](https://github.com/Security-Onion-Solutions/security-onion/wiki/Sysmon)
-*   e[tcl](https://github.com/Security-Onion-Solutions/security-onion/wiki/tcl)
+*   [tcl](https://github.com/Security-Onion-Solutions/security-onion/wiki/tcl)
 *   [TeamMembers](https://github.com/Security-Onion-Solutions/security-onion/wiki/TeamMembers)
 *   [ThirdPartyIntegration](https://github.com/Security-Onion-Solutions/security-onion/wiki/ThirdPartyIntegration)
 *   [TimeZones](https://github.com/Security-Onion-Solutions/security-onion/wiki/TimeZones)

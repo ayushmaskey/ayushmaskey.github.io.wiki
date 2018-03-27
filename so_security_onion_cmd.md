@@ -40,7 +40,7 @@ Commands
   * download `sudo apt install securityonion-elastic`
   * configure `sudo so-elastic-configure` 
     * create docker network `so-elastic-net`
-    * 
+    * `so-elastic-*`
 
 
 ## services
@@ -296,10 +296,15 @@ disable PRADS, PADS and sancp and http_agent --> just coz
   * bro
     * `type: bro_conn` `/etc/logstash/conf.d/1100_preprocess_bro_conn.conf`
     * `type: bro_*` `/etc/logstash/conf.d/*.conf`
+  * beats `logstash-beats-*`
+
+### beats
+ * `so-allow` --> b
+ * Windows: `c:\\program files\filebeat\filebeat.log`
+ * linux: `/var/log/filebeat/filebeat'
+ * Windows: `c:\\program files\winlogbeat\winlogbeat.log`
 
 * something `/nsm/administration.conf`
-
-
 
 
 ## rules 
@@ -324,7 +329,8 @@ PREPROC_RULE_PATH
 ## [apache]
 
 ## [my-sql]
-* [mysql turing](https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning)
+* configure mySQL `echo "debconf debconf/frontend select noninteractive" | sudo debconf-set-selections`
+* [mysql tuning](https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning)
 * my sql / db server: table 'securityonion.db.sancp does not exisits
 * /etc/nsm/server-eth0/sensor.conf --> enable PRADS for mysql
 

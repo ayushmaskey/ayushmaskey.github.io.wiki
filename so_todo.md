@@ -12,8 +12,9 @@ categorize sguil events
 
 * verify port 43 is open for domainstats whois lookups
 
-* beats 
-figure out 
-IIS logs
-SQL logs
-delete from iptables dockers
+> beats 
+* figure out 
+* IIS logs
+* SQL logs
+* delete from iptables dockers
+* encrypt beats data
