@@ -6,7 +6,9 @@
 
 
 * create client connection: 
-   `es = connections.create_connection( hosts= ['localhost'], timeout=20)`
+```python
+es = connections.create_connection( hosts= ['localhost'], timeout=20)`
+```
 
 
 * create Search, bind it to client: `s = Search(using=es)`
@@ -17,12 +19,18 @@
 
 
 * query: `s.query('match', title='python')`
-* query twice: `s = s.query( 'match', title='python').query( ~Q('match', title='ruby ) )`
-   * combines queries
-   * alternative: `s.query( Q() & ~Q() )`
-   * equivalent
-     `Q('match', title='python') == Match(title='python') == Q({match:{title:'python'}})`
+* query twice: 
+```python
+s = s.query( 'match', title='python').query( ~Q('match', title='ruby ) )
+```
 
+* combines queries
+   * alternative: `s.query( Q() & ~Q() )`
+
+* equivalent
+```python
+Q('match', title='python') == Match(title='python') == Q({match:{title:'python'}})
+```
 
 * boolean
 ```python

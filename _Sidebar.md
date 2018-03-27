@@ -34,8 +34,8 @@
    * [FreqServer](so_elk_freqserver)
    * Elastic library
      * [Elastic DSL](so_elasticsearch_dsl)
-     * [Elastic py](so_elasticsearch_ps)
-     * [pyElasticSearch](so_elk-py2_tut.md)
+     * [Elastic py](so_elasticsearch_py)
+     * [pyElasticSearch](so_elk-py2_tut)
    * [Elastic 24hour](so_elasticsearch_24hour)
  * [bro](so_bro)
  * [Snort](so_snort)
