@@ -15,6 +15,11 @@
 
 ## Security Onion ##
  * [TODO](so_todo)
+ * Tutorials
+   * [elastic py](so_elk-py_tut)
+   * [elastic dsl](so_elk-dsl_tut)
+   * [elastic rest](so_elk-rest_tut)
+   * [Elastic Tutorial](so_elasticsearch_tut)
  * [Security Onion Overview](so_security_onion_overview)
    * [Seurity Onion Cmd](so_security_onion_cmd)
    * [security onion wiki](so_wiki_topics)
@@ -30,7 +35,7 @@
    * Elastic library
      * [Elastic DSL](so_elasticsearch_dsl)
      * [Elastic py](so_elasticsearch_ps)
-   * [Elastic Tutorial](so_elasticsearch_tut)
+     * [pyElasticSearch](so_elk-py2_tut.md)
    * [Elastic 24hour](so_elasticsearch_24hour)
  * [bro](so_bro)
  * [Snort](so_snort)
