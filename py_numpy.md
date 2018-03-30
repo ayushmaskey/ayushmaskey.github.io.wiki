@@ -6,6 +6,10 @@
  * [printing arrays](#printing-arrays)
  * [basic operations](#basic-operations)
  * [universal functions](#universal-functions)
+ * [indexing slicing iterating](#indexing-slicing-iterating)
+ * [shape manipulation](#shape-manipulation)
+ * [stacking together different arrays](#stacking-together-different-arrays)
+ * [splitting array](#splitting-array)
 
 ## basics
 * objective: homogeneous multidimensional array
@@ -306,7 +310,215 @@ array([0, 1, 2])
 array([ 1.        ,  2.71828183,  7.3890561 ])
 >>> 
 ```
- * np.sqrt(B), np.add() ....
+ * np.sqrt(B), np.add(), mean, std .... many more
+
+## indexing slicing iterating
+
+* 1D array same ad python list
+```python
+>>> a = np.arange(10) ** 3
+>>> a
+array([  0,   1,   8,  27,  64, 125, 216, 343, 512, 729])
+>>> #2 inclusive, 5 exclusive
+>>> a[2:5]
+array([ 8, 27, 64])
+>>> #from 0 to 6 change every 2nd element to -1000
+>>> a[:6:2] = -1000
+>>> a
+array([-1000,     1, -1000,    27, -1000,   125,   216,   343,   512,   729])
+>>> #reverse a
+>>> a[: : -1]
+array([  729,   512,   343,   216,   125, -1000,    27, -1000,     1, -1000])
+>>> for i in a:
+...     print(i**(1/3.))
+... 
+__main__:2: RuntimeWarning: invalid value encountered in power
+nan
+1.0
+nan
+3.0
+nan
+5.0
+6.0
+7.0
+8.0
+9.0
+>>> 
+```
+
+* multidimential arrays can have one index per axis
+```python
+>>> def f(x,y):
+...     return 10*x + y
+... 
+>>> b = np.fromfunction(f, (5,4), dtype=int)
+>>> b
+array([[ 0,  1,  2,  3],
+       [10, 11, 12, 13],
+       [20, 21, 22, 23],
+       [30, 31, 32, 33],
+       [40, 41, 42, 43]])
+>>> b[2,3]
+23
+>>> b[0:5, 1]
+array([ 1, 11, 21, 31, 41])
+>>> 
+>>> b[1:3, : ]
+array([[10, 11, 12, 13],
+       [20, 21, 22, 23]])
+>>> 
+>>> b[-1]
+array([40, 41, 42, 43])
+
+```
+
+* iteration
+```python
+>>> for row in b:
+...     print(row)
+... 
+[0 1 2 3]
+[10 11 12 13]
+[20 21 22 23]
+[30 31 32 33]
+[40 41 42 43]
+>>> 
+```
+
+* operation on each element
+```python
+>>> for element in b.flat:
+...     print(element)
+... 
+0
+1
+2
+3
+10
+11
+12
+13
+20
+21
+22
+23
+30
+31
+32
+33
+40
+41
+42
+43
+>>> 
+```
+## shape manipulation
+
+* ravel() flattens the array
+* reshape() returns modified shape
+* resize() modifies array itself
+* T returns transposed array
+```python
+>>> a = np.floor(10 * np.random.random( (3,4) ) )
+>>> a
+array([[ 2.,  1.,  9.,  5.],
+       [ 4.,  9.,  2.,  2.],
+       [ 1.,  4.,  7.,  1.]])
+>>> a.shape
+(3, 4)
+>>> 
+>>> a.ravel()
+array([ 2.,  1.,  9.,  5.,  4.,  9.,  2.,  2.,  1.,  4.,  7.,  1.])
+>>> 
+>>> a.reshape(6,2)
+array([[ 2.,  1.],
+       [ 9.,  5.],
+       [ 4.,  9.],
+       [ 2.,  2.],
+       [ 1.,  4.],
+       [ 7.,  1.]])
+>>> 
+>>> a.T
+array([[ 2.,  4.,  1.],
+       [ 1.,  9.,  4.],
+       [ 9.,  2.,  7.],
+       [ 5.,  2.,  1.]])
+>>> 
+>>> a.resize( (2,6) )
+>>> a
+array([[ 2.,  1.,  9.,  5.,  4.,  9.],
+       [ 2.,  2.,  1.,  4.,  7.,  1.]])
+>>>
+>>> a.T.shape
+(4, 3)
+>>> a.shape
+(3, 4)
+>>> 
+```
+
+## stacking together different arrays
+
+* vstack: vertical stack
+  * for 1D array: np.column_stack
+* hstack: horizontal stack
+* newaxis
+
+```python
+>>> a = np.floor(10 * np.random.random( (2,2) ) )
+>>> a
+array([[ 3.,  3.],
+       [ 8.,  3.]])
+>>> b = np.floor(10 * np.random.random( (2,2) ) )
+>>> b
+array([[ 8.,  2.],
+       [ 3.,  0.]])
+>>> np.vstack( (a,b))
+array([[ 3.,  3.],
+       [ 8.,  3.],
+       [ 8.,  2.],
+       [ 3.,  0.]])
+>>> np.hstack( (a,b))
+array([[ 3.,  3.,  8.,  2.],
+       [ 8.,  3.,  3.,  0.]])
+```
+## splitting array
+
+* hsplit: split along horizontal axis
+  * specify number of equally shaped arrays
+  * or specify columns after which division should occur
+* vsplit: split along vertical axis
+```python
+>>> a = np.floor( 10 * np.random.random( (2, 12) ) )
+>>> a
+array([[ 8.,  7.,  3.,  1.,  6.,  3.,  5.,  6.,  5.,  8.,  0.,  7.],
+       [ 8.,  5.,  2.,  4.,  6.,  0.,  2.,  3.,  9.,  6.,  7.,  6.]])
+>>> #split into 3 arrays 
+>>> np.hsplit(a,3)
+[array([[ 8.,  7.,  3.,  1.],
+       [ 8.,  5.,  2.,  4.]]), 
+array([[ 6.,  3.,  5.,  6.],
+       [ 6.,  0.,  2.,  3.]]), 
+array([[ 5.,  8.,  0.,  7.],
+       [ 9.,  6.,  7.,  6.]])]
+>>> # split a ater third and 4th column
+>>> np.hsplit(a, (3,4) )
+[array([[ 8.,  7.,  3.],
+       [ 8.,  5.,  2.]]), 
+array([[ 1.],
+       [ 4.]]), 
+array([[ 6.,  3.,  5.,  6.,  5.,  8.,  0.,  7.],
+       [ 6.,  0.,  2.,  3.,  9.,  6.,  7.,  6.]])]
+>>> 
+```
+
+
+
+
+
+
+
+
+
 
 
 
