@@ -63,6 +63,7 @@
  * Libraries
    * [pyperclip](py_lib_pyperclip)
    * [reading and writing files](py_io)
+   * [numpy](py_numpy)
 
 ## Certified Ethical Hacker ##
  * [foot printing and reconnaissance](ceh_2_footprinting) 

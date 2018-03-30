@@ -49,6 +49,8 @@ sudo pip3 install elasticsearch
 sudo pip3 install elasticsearch_dsl
 sudo pip3 install requests
 sudo pip3 install PyWavelets
+sudo pip3 install json
+sudo pip3 install click
 ```
 
 ## sublime
