@@ -10,6 +10,7 @@
  * [shape manipulation](#shape-manipulation)
  * [stacking together different arrays](#stacking-together-different-arrays)
  * [splitting array](#splitting-array)
+ * [copies and views](#copies-and-views)
 
 ## basics
 * objective: homogeneous multidimensional array
@@ -510,7 +511,7 @@ array([[ 6.,  3.,  5.,  6.,  5.,  8.,  0.,  7.],
        [ 6.,  0.,  2.,  3.,  9.,  6.,  7.,  6.]])]
 >>> 
 ```
-
+## copies and views
 
 
 

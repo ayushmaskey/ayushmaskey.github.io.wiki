@@ -64,6 +64,7 @@
    * [pyperclip](py_lib_pyperclip)
    * [reading and writing files](py_io)
    * [numpy](py_numpy)
+   * [matplotlib](py_matplotlib)
 
 ## Certified Ethical Hacker ##
  * [foot printing and reconnaissance](ceh_2_footprinting) 
