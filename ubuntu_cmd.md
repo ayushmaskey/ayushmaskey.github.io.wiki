@@ -42,6 +42,10 @@ sudo ntpdate ntp.ubuntu.com pool.ntp.org
 **firewall**
 ```
 sudo so-allow
+
+**virtual terminal**
+get in --> `alt + ctrl + F4`
+get out --> `alt + ctrl + fn + F7`
 ```
 
 ## [google drive]
