@@ -33,7 +33,7 @@ Commands
 ## [automating setup](https://github.com/Security-Onion-Solutions/security-onion/wiki/Automating-Setup) 
 * automating setup ` sosetup `
 * $location `/usr/share/securityonion/sosetup.conf`
-* make a copy before ending `cp $location ~ && nano ~/sosetup.conf`
+  * make a copy before editing `cp $location ~ && nano ~/sosetup.conf`
 * another option ` sosetup -w ~/sosetup.conf ` and answer questions
 * testing / running setup ` sudo sosetup -f ~/sosetup.conf `
 * elastic

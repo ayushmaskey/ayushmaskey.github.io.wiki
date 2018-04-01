@@ -110,3 +110,79 @@ plt.legend()
 
 plt.show()
 ```
+
+* pie chart
+```python
+import matplotlib.pyplot as plt
+
+slices = [7,2,2,13]
+activities = ['sleeping','eating','working','playing']
+clr = ['b','m','r','c']
+
+plt.pie(slices, 
+	labels=activities, 
+	colors=clr, 
+	startangle=90, 
+	shadow=True, 
+	explode=(0,0.1,0,0),
+	autopct='%1.1f%%' )
+
+plt.title('test graph\nNext Line')
+
+plt.show()
+```
+
+* loading data using csv
+```python
+import matplotlib.pyplot as plt
+import csv
+
+x = []
+y = []
+
+with open('./test.csv', 'r') as csvfile:
+	plots = csv.reader(csvfile, delimiter=',')
+	for row in plots:
+		x.append(int(row[0]))
+		y.append(int(row[1]))
+
+plt.plot(x, y, label="from csv")
+
+
+
+plt.xlabel('test x axis')
+plt.ylabel('test y axis')
+plt.title('test graph\nNext Line')
+plt.legend()
+
+plt.show()
+```
+
+* loading data using numpy
+```python
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+x, y = np.loadtxt('./test.csv', delimiter=',', unpack=True)
+plt.plot(x, y, label='using numpy')
+
+plt.xlabel('test x axis')
+plt.ylabel('test y axis')
+plt.title('test graph\nNext Line')
+plt.legend()
+
+plt.show()
+```
+
+* convert unix time
+```python
+import datetime as dt
+import time
+
+current = time.time()
+dateconv = np.vectorize(dt.datetime.fromtimestamp)
+date = dateconv(current)
+
+print(date)
+```
