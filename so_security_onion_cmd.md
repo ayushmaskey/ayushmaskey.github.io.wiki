@@ -46,7 +46,8 @@ Commands
 ## services
 
 * general statistics ` sudo sostat | less `
-
+* guided tour of sostat `sudo sostat-quick`
+* redacted info `sudo sostat-redacted`
 * all services
 ```bash
 sudo service nsm status

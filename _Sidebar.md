@@ -15,6 +15,7 @@
 
 ## Security Onion ##
  * [TODO](so_todo)
+ * [troubleshoot](so_troubleshoot)
  * Tutorials
    * [elastic py](so_elk-py_tut)
    * [elastic dsl](so_elk-dsl_tut)
