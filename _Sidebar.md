@@ -61,9 +61,16 @@
  * [functions](py_functions)
  * [Data Abstraction](py_data_abstraction)
  * [Trees](py_trees)
+ * [containers](py_container)
+ * [object](py_object)
  * Libraries
-   * [pyperclip](py_lib_pyperclip)
-   * [reading and writing files](py_io)
+   * [useful libs](py_lib_quick_peek)
+	* datetime, json, pyperclip, io
+   * [numpy](py_lib_numpy)
+   * [matplotlib](py_lib_matplotlib)
+   * [wavelets](py_wavelet)
+ * Tutorial
+   * [working with timeserier](py_tut_timeseries)
 
 ## Certified Ethical Hacker ##
  * [foot printing and reconnaissance](ceh_2_footprinting) 
