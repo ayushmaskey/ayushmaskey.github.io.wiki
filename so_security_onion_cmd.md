@@ -37,7 +37,8 @@ Commands
 * another option ` sosetup -w ~/sosetup.conf ` and answer questions
 * testing / running setup ` sudo sosetup -f ~/sosetup.conf `
 * elastic
-  * download `sudo apt install securityonion-elastic`
+  * install `sudo apt install securityonion-elastic`
+  * download `sudo so-elastic-download`
   * configure `sudo so-elastic-configure` 
     * create docker network `so-elastic-net`
     * `so-elastic-*`

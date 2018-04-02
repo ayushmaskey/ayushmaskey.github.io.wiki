@@ -37,20 +37,28 @@ ls /usr/local/lib/python3.*/dist-packages
 
 sudo apt-get install -y python3-pip
 sudo apt-get install -y python-pip
+
+sudo apt-get install pyton3-pyperclip
+
+sudo pip3 install python-craigslist
+sudo pip3 install scapy-python3
+
+sudo pip3 install elasticsearch
+sudo pip3 install elasticsearch_dsl
+
+sudo pip3 install requests
+sudo pip3 install json
+sudo pip3 install click
+
 sudo apt-get install python3-numpy
 sudo apt-get install pyton3-matplotlib
 sudo apt-get install pyton3-scipy
-sudo apt-get install pyton3-pyperclip
 sudo apt-get install pyton3-sklearn
 sudo pip3 install pymining
-sudo pip3 install python-craigslist
-sudo pip3 install scapy-python3
-sudo pip3 install elasticsearch
-sudo pip3 install elasticsearch_dsl
-sudo pip3 install requests
 sudo pip3 install PyWavelets
-sudo pip3 install json
-sudo pip3 install click
+sudp pip3 install quandl	# import financial indicator
+sudo pip3 install pandas
+sudo pip3 install fbprophet	# facebook machine learning
 ```
 
 ## sublime

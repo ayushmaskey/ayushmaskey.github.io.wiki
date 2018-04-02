@@ -63,7 +63,7 @@ plt.show()
 ```
 
 * scatter plot
-``python
+```python
 import matplotlib.pyplot as plt
 
 x = [1,2,3,4,5,6,7,8]
@@ -175,14 +175,4 @@ plt.legend()
 plt.show()
 ```
 
-* convert unix time
-```python
-import datetime as dt
-import time
 
-current = time.time()
-dateconv = np.vectorize(dt.datetime.fromtimestamp)
-date = dateconv(current)
-
-print(date)
-```
