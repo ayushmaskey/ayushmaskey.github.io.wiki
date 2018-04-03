@@ -42,7 +42,8 @@ ls /usr/local/lib/python3.*/dist-packages
 
 sudo apt-get install -y python3-pip
 sudo apt-get install -y python-pip
-sudo apt-get install pyton3-pyperclip
+sudo pip install --upgrade pip
+sudo pip3 install pyton3-pyperclip
 sudo pip3 install python-craigslist
 sudo pip3 install scapy-python3
 sudo pip3 install elasticsearch
@@ -56,7 +57,7 @@ sudo pip3 install scipy
 sudo pip3 install sklearn
 sudo pip3 install pymining
 sudo pip3 install PyWavelets
-sudp pip3 install quandl	# import financial indicator
+sudo pip3 install quandl	# import financial indicator
 sudo pip3 install pandas
 sudo pip3 install fbprophet	# facebook machine learning
 ```
