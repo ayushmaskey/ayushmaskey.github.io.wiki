@@ -340,7 +340,7 @@ chmod a+x /usr/local/bin/rsub
 **client sublime**
 ```
 ctrl + shift + P 	#to open package mannager 
-choose install package
+choose Package control: install package
 search rsub and install
 ```
 **ssh into remote machine**
