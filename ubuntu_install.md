@@ -28,6 +28,10 @@ sudo apt-get purge packageName		#clean out config files as well
 
 sudo apt-get update -s packageName 	#simulate dry run
 sudo apt-get update -d packageName	#download files but not install
+
+sudo add-apt-repository ppa:<repository>  #webupd8team/sublime-text-3
+sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
+
 ```
 
 # Package installation and settings
