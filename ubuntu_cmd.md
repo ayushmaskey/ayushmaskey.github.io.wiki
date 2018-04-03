@@ -1,7 +1,6 @@
 # Table of content for linux commands
  * [back to ToC](./table_of_content.md)
  * [maintenance](#maintenance)
- * [google drive](#google-drive)
  * [Environment](#environment)
  * [Directory](#directory)
  * [unix folders](#unix-folders)
@@ -48,9 +47,6 @@ get in --> `alt + ctrl + F4`
 get out --> `alt + ctrl + fn + F7`
 ```
 
-## [google drive]
-```grive -a```
-
 ## Environment
 * **path name of the files which would be executed in current environment** `which nodejs`
 * **who is logged in** `who`
@@ -96,15 +92,14 @@ env							#returns list of all environment variables for current user
 
 * **shorten path name in terminal**
 ```
-vim ~/.bashrc
+gedit ~/.bashrc
 ```
 ```
 if [ "$color_prompt" = yes ]; then
-    PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
+    PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u\[\033[00m\]:\[\033[01;34m\]\W\[\033[00m\]\$ '
 else
-    PS1='${debian_chroot:+($debian_chroot)}\u@\h:\w\$ '
+    PS1='${debian_chroot:+($debian_chroot)}\u:\W\$ '
 fi
-unset color_prompt force_color_prompt
 ```
 make ???- maintain group of programs
 systemd-analyze blame
@@ -346,7 +341,7 @@ chmod a+x /usr/local/bin/rsub
 **client sublime**
 ```
 ctrl + shift + P 	#to open package mannager 
-choose install package
+choose Package control: install package
 search rsub and install
 ```
 **ssh into remote machine**

@@ -3,15 +3,16 @@
  * [install and remove](#install-and-remove)
  * [python](#python)
  * [sublime](#sublime)
+ * [grive](#grive)
+ * [docker](#docker)
+ * [git](#git)
  * [nodejs](#nodejs)
  * [meteor](#meteor)
  * [semantic-ui](#semantic-ui)
  * [eslint](#eslint)
- * [docker](#docker)
  * [hadoop](#hadoop)
  * [spark](#spark)
  * [sqlite3](#sqlite3)
- * [git](#git)
  * [jekyll](#jekyll)
  * [pycharm](#pycharm)
  * [live reload](#live-reload)
@@ -27,6 +28,10 @@ sudo apt-get purge packageName		#clean out config files as well
 
 sudo apt-get update -s packageName 	#simulate dry run
 sudo apt-get update -d packageName	#download files but not install
+
+sudo add-apt-repository ppa:<repository>  #webupd8team/sublime-text-3
+sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
+
 ```
 
 # Package installation and settings
@@ -70,30 +75,15 @@ echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sou
 sudo apt-get update
 sudo apt-get install sublime-text
 ```
-or
+
+## grive
 ```bash
-sudo add-apt-repository ppa:webupd8team/sublime-text-3
+sudo add-apt-repository ppa:nilarimogard/webupd8
 sudo apt-get update
-sudo apt-get install sublime-text-installer
-```
+sudo apt-get install grive
 
-## nodejs
-```bash
-sudo apt install nodejs
-sudo apt install npm
+grive -a
 ```
-## meteor
-```bash
-sudo apt install curl
-curl https://install.meteor.com/ | sh
-sudo npm install -g gulp
-```
-## semantic-ui
-```sudo npm install semantic-ui --save```
-
-## eslint
-```sudo npm install -g eslint```
-
 ## [docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04)
 ```
 #remvove docker for fresh install
@@ -115,6 +105,36 @@ sudo apt-get install -y docker-ce
 #verify docker is running
 sudo systemctl status docker
 ```
+## git
+```
+sudo apt-get install git
+
+#set time for password
+git config --global credential.helper "cache --timeout=3600"
+
+#enable git push
+git config --global push.default matching
+git config --global user.name "amaskey"
+git config --global user.email "maskey.maskey@gmail.com"		
+```
+
+## nodejs
+```bash
+sudo apt install nodejs
+sudo apt install npm
+```
+## meteor
+```bash
+sudo apt install curl
+curl https://install.meteor.com/ | sh
+sudo npm install -g gulp
+```
+## semantic-ui
+```sudo npm install semantic-ui --save```
+
+## eslint
+```sudo npm install -g eslint```
+
 
 ## [hadoop](https://www.digitalocean.com/community/tutorials/how-to-install-hadoop-in-stand-alone-mode-on-ubuntu-16-04)
 ```
@@ -175,18 +195,7 @@ git clone git://github.com/apache/spark.git -b branch-2.2
 ```sudo apt-get sqlite3 libsqlite3-dev```
 
 
-## git
-```
-sudo apt-get install git
 
-#set time for password
-git config --global credential.helper "cache --timeout=3600"
-
-#enable git push
-git config --global push.default matching
-git config --global user.name "amaskey"
-git config --global user.email "maskey.maskey@gmail.com"		
-```
 ## [jekyll](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-jekyll-development-site-on-ubuntu-16-04)
 ```
 sudo gem install jekyll bundler
