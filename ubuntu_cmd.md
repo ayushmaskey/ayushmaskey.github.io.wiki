@@ -8,7 +8,7 @@
  * [Files](#files)
  * [vim](#vim)
  * [nano](#nano)
- * [Permissions and Groups](#permissions-and-groups)
+ * [users groups and permissions](#users-groups-and-permissions)
  * [wget](#wget)
  * [tar](#tar)
  * [ssh with sublime](#ssh-with-sublime)
@@ -52,33 +52,20 @@ get out --> `alt + ctrl + fn + F7`
 ```grive -a```
 
 ## Environment
-**path name of the files which would be executed in current environment**
-```which nodejs```
-
-**who is logged in**
-```who```
-
-**clear screen**
-```clear```
-
-**change password**
-```passwd root```
-
-**Ubuntu Version**
-```lsb_release -a```
-
-**maintenance package**
-```sudo apt-get installlocalepurge```
-
-**ucaresystem**
-```
+* **path name of the files which would be executed in current environment** `which nodejs`
+* **who is logged in** `who`
+* **clear screen** `clear`
+* **change password** `passwd root`
+* **Ubuntu Version**`lsb_release -a`
+* **maintenance package** `sudo apt-get installlocalepurge`
+* **ucaresystem**
+```bash
 sudo add-apt-repository ppa:utappia/stable
 sudo apt update
 sudo apt install ucaresystem-core
 ```
-
-**move file across ssh**
-```
+* **move file across ssh**
+```bash
 # linux to linux
 scp /pwd/fileName amaskey@ip:pwd/fileName
 # windows to linux(https://community.nxp.com/thread/220596)
@@ -87,9 +74,8 @@ scp /pwd/fileName amaskey@ip:pwd/fileName
 set PATH=C:\Program Files\PuTTY
 pscp "c:\..\..\desktop\filename.txt" username@ubuntu:/home/user
 ```
-
-**adding trusted cert**
-```
+* **adding trusted cert**
+```bash
 In ubuntu:
     Go to /usr/local/share/ca-certificates/
     Create a new folder, i.e. "sudo mkdir school"
@@ -98,10 +84,7 @@ In ubuntu:
     Run "sudo update-ca-certificates"
 
 ```
-
-**display manual of specified command**
-```man ls```
-
+* **display manual of specified command** `man ls`
 ```
 alias pd="pwd"						#create shortcuts no space pd="pwd"
 export USER="me myself and I"				#export makes the variable available to all child session
@@ -111,7 +94,7 @@ history							#history of commands used in the session
 env							#returns list of all environment variables for current user
 ```
 
-**shorten path name in terminal**
+* **shorten path name in terminal**
 ```
 vim ~/.bashrc
 ```
@@ -126,7 +109,7 @@ unset color_prompt force_color_prompt
 make ???- maintain group of programs
 systemd-analyze blame
 
-**remove error message**
+* **remove error message**
 ```
 ls -l /var/crash
 sudo rm /var/crash/*
@@ -285,43 +268,32 @@ ctrl+x									#exit
 nano ~/.bash_profile							#stores environment variables
 ```
 
-## permissions and groups
-**current permission**
+## users groups and permissions
+* **current permission**
 ```
 ll
   -rwxrwxrwx	username	group
   drws------
 ```
- * first: dash '-' then normal file, if 'd' then directory
- * next 3 = owner permission: r (read), w(write), x(execute), -(no permission) 
- * next 3 = group permission
- * final 3 = rest of the world permission
- * first - owner of file
- * second - group the file belongs to #groups <username> to get groups memmbership
- 
-**change permission**
-```chmod 664 test.html ( rw-rw-r-- )```
+  * first: dash '-' then normal file, if 'd' then directory
+  * next 3 = owner permission: r (read), w(write), x(execute), -(no permission) 
+  * next 3 = group permission
+  * final 3 = rest of the world permission
+  * first - owner of file
+  * second - group the file belongs to #groups <username> to get groups memmbership
 
-**permission number representation**
-```0(---), 1(--x), 2(-w-), 3(-wx), 4(r--), 5(r-x), 6(rw-), 7(rwx)```
+* **permission number representation** `0(---), 1(--x), 2(-w-), 3(-wx), 4(r--), 5(r-x), 6(rw-), 7(rwx)`
+* **change permission** `chmod 664 test.html ( rw-rw-r-- )`
+* **take ownership** `chown <username> -R filename`
+* **recursively change ownership of all files and folders** `chown -R hduser:hduser /opt/hdfs`
 
-**take ownership**
-```chown <username> -R filename```
-
-**recursively change ownership of all files and folders**
-```chown -R hduser:hduser /opt/hdfs```
-
-**add user to group**
-```usermod -aG sudo <username>```
-
-** all users**
-``` compgen -u```
-
-**all groups**
-```compgen -g```
-
-** all groups of  user ** 
-```groups amaskey```
+* **add user interactive** `adduser <username>`
+* **add user to group** `usermod -aG sudo <username>`
+* **all users** ` compgen -u`
+* **all groups** `compgen -g`
+* **all groups of  user** `groups <username>`
+* **test sudo access** `sudo - <username>`
+* **change password** `sudo passwd <username>`
 
 **disable ipv6**
 ```

@@ -28,6 +28,21 @@ Commands
   * [rules](#rules)
   * [alerts](#alerts)
 
+## installation
+* donwload latest iso --> verify iso
+* format and install
+* `sudo sosetup`
+   * evaluation mode and experimental mode for elastic stack
+   * choose management interface
+   * choose monitoring interface
+* create credential for OS `sudo adduser <username>`
+* create credential for kibana/sguil... `sudo nsm_server_user-add`
+* test kibana, squert and squil
+* [firewall](#firewall) : `so-allow`
+* [email notification](./so_email.md) `so-email`
+* beats - all host, exchange, sql, file server, app, smpp-ap/we??, dts, dm, lan, sysaid, qs1
+* update snort config: `/etc/nsm/$host-interface/snort.conf`
+* update bro config: `/etc/networks.cfg`
 
  
 ## [automating setup](https://github.com/Security-Onion-Solutions/security-onion/wiki/Automating-Setup) 
@@ -226,6 +241,9 @@ disable PRADS, PADS and sancp and http_agent --> just coz
 ### pulled pork 
 `/etc/nsm/pulledpork/pulledpork.conf`
 
+### rules 
+* IDS (downloaded by pulled pork) `/etc/nsm/rules/downloaded.rules`
+* IDS (local) `/etc/nsm/rules/local.rules`
 
 * maintenance `/etc/cron.d/`
 
@@ -303,15 +321,13 @@ disable PRADS, PADS and sancp and http_agent --> just coz
 ### beats
  * `so-allow` --> b
  * Windows: `c:\\program files\filebeat\filebeat.log`
- * linux: `/var/log/filebeat/filebeat'
+ * linux: `/var/log/filebeat/filebeat`
  * Windows: `c:\\program files\winlogbeat\winlogbeat.log`
 
 * something `/nsm/administration.conf`
 
 
-## rules 
-* IDS (downloaded) `/etc/nsm/rules/downloaded.rules`
-* IDS (local) `/etc/nsm/rules/local.rules`
+
 
 
 ```bash
