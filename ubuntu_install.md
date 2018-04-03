@@ -43,8 +43,8 @@ ls /usr/local/lib/python3.*/dist-packages
 sudo apt-get install -y python3-pip
 sudo apt-get install -y python-pip
 sudo pip install --upgrade pip
-sudo pip3 install pyton3-pyperclip
-sudo pip3 install python-craigslist
+sudo pip3 install pyperclip
+sudo pip3 install craigslist
 sudo pip3 install scapy-python3
 sudo pip3 install elasticsearch
 sudo pip3 install elasticsearch_dsl
