@@ -42,6 +42,7 @@ ls /usr/local/lib/python3.*/dist-packages
 
 sudo apt-get install -y python3-pip
 sudo apt-get install -y python-pip
+sudo apt-get install -y python3-tk
 sudo pip install --upgrade pip
 sudo pip3 install --upgrade pip
 sudo pip3 install pyperclip
