@@ -1,7 +1,6 @@
 # Table of content for linux commands
  * [back to ToC](./table_of_content.md)
  * [maintenance](#maintenance)
- * [google drive](#google-drive)
  * [Environment](#environment)
  * [Directory](#directory)
  * [unix folders](#unix-folders)
@@ -47,9 +46,6 @@ sudo so-allow
 get in --> `alt + ctrl + F4`
 get out --> `alt + ctrl + fn + F7`
 ```
-
-## [google drive]
-```grive -a```
 
 ## Environment
 * **path name of the files which would be executed in current environment** `which nodejs`
