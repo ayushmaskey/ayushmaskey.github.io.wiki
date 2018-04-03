@@ -50,10 +50,10 @@ sudo pip3 install elasticsearch_dsl
 sudo pip3 install requests
 sudo pip3 install json
 sudo pip3 install click
-sudo apt-get install python3-numpy
-sudo apt-get install pyton3-matplotlib
-sudo apt-get install pyton3-scipy
-sudo apt-get install pyton3-sklearn
+sudo pip3 install numpy
+sudo pip3 install matplotlib
+sudo pip3 install scipy
+sudo pip3 install sklearn
 sudo pip3 install pymining
 sudo pip3 install PyWavelets
 sudp pip3 install quandl	# import financial indicator
