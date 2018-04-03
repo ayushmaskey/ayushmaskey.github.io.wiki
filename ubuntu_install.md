@@ -3,6 +3,7 @@
  * [install and remove](#install-and-remove)
  * [python](#python)
  * [sublime](#sublime)
+ * [grive](#grive)
  * [nodejs](#nodejs)
  * [meteor](#meteor)
  * [semantic-ui](#semantic-ui)
@@ -70,11 +71,14 @@ echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sou
 sudo apt-get update
 sudo apt-get install sublime-text
 ```
-or
+
+## grive
 ```bash
-sudo add-apt-repository ppa:webupd8team/sublime-text-3
+sudo add-apt-repository ppa:nilarimogard/webupd8
 sudo apt-get update
-sudo apt-get install sublime-text-installer
+sudo apt-get install grive
+
+grive -a
 ```
 
 ## nodejs
