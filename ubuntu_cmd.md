@@ -232,7 +232,8 @@ libreoffice "fileName.doc .pptx .xls"
 ```
 
 **tail** 
-* print last 10 lines of file `sudo tail -f /etc/logstash/logstash.log`
+* print last 10 lines `sudo tail -f /etc/logstash/logstash.log`
+* print last 30 lines `sudo tail -30 /var/log/nsm/securityonion/sguid.log`
 
 ## vim
 ```vim fileName```
@@ -320,7 +321,7 @@ cat /proc/sys/net/ipv6/conf/all/disable_ipv6
 ```wget -r -H http://www.example.com```
 
 ## tar
-** untar **
+**untar**
 ```
 tar -xzvf fileName.tar.gz
  -x flag to extract
@@ -328,7 +329,7 @@ tar -xzvf fileName.tar.gz
  -v verbose output
  -f specify that we are extracting from a file
 ```
-** read file without untar **
+**read file without untar**
 ```
 tar -tf fileName
  -t list

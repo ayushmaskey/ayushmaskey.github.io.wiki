@@ -42,7 +42,8 @@ Commands
 * [email notification](./so_email.md) `so-email`
 * beats - all host, exchange, sql, file server, app, smpp-ap/we??, dts, dm, lan, sysaid, qs1
 * update snort config: `/etc/nsm/$host-interface/snort.conf`
-* update bro config: `/etc/networks.cfg`
+* update bro config: `/etc/networks.cfg` --> update subnets --> `sudo broctl install` 
+   * `sudo broctl diag`
 
  
 ## [automating setup](https://github.com/Security-Onion-Solutions/security-onion/wiki/Automating-Setup) 
@@ -119,14 +120,11 @@ EXTERNAL_NET
 ```
 
 * bro config  file ` /opt/bro/etc/network.cfg`
-
 * create IDS alert ` curl http://testmyids.com `
-
 * sguil -->  GUI
-
 * squert --> https://hostname
-
 * squil `/etc/nsm/securityonion.conf` change `DAYSTOKEEP: 30 (default)`
+   *`sudo tail -30 /var/log/nsm/securityonion/sguid.log`
 
 ## new user 
 add user ` sudo nsm_server_user-add `
