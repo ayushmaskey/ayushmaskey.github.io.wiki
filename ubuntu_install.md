@@ -34,6 +34,15 @@ sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
 
 ```
 
+## useful changes 
+ * click to minimize
+`gsettings set org.compiz.unityshell:/org/compiz/profiles/unity/plugins/unityshell/ launcher-minimize-window true`
+ * install unity tweak tool from ubuntu software
+   * unity tool --> workspaces --> additional --> focus mode --> mouse
+ * menu window not menu bar `system settings --> appearance --> behavior --> show menu for window in the windows title bar + menu always visible`
+ * power management `sudo apt install tlp tlp-rdw` `sudo tlp start`
+ * disable guess session `sudo sh -c "echo 'allow-guest=false' >> /usr/share/lightdm/lightdm.conf.d/50-ubuntu.conf"`
+ * disk space cleaner `sudo apt-get install bleachbit`
 # Package installation and settings
 
 ## python
