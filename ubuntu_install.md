@@ -43,7 +43,15 @@ sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
  * power management `sudo apt install tlp tlp-rdw` `sudo tlp start`
  * disable guess session `sudo sh -c "echo 'allow-guest=false' >> /usr/share/lightdm/lightdm.conf.d/50-ubuntu.conf"`
  * disk space cleaner `sudo apt-get install bleachbit`
-# Package installation and settings
+ * remina
+```bash
+sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
+sudo apt-get update
+sudo apt-get install remmina remmina-plugin-rdp remmina-plugin-secret
+```
+ * idea
+ * texmaker
+ * aescrypt
 
 ## python
 ```bash
@@ -124,7 +132,7 @@ git config --global credential.helper "cache --timeout=3600"
 #enable git push
 git config --global push.default matching
 git config --global user.name "amaskey"
-git config --global user.email "maskey.maskey@gmail.com"		
+git config --global user.email "maskey.maskey@gmail.com"	
 ```
 
 ## nodejs
