@@ -62,6 +62,7 @@ sudo pip3 install PyWavelets
 sudo pip3 install quandl	# import financial indicator
 sudo pip3 install pandas
 sudo pip3 install fbprophet	# facebook machine learning
+sudo pip3 install pygtk         # run matplotlib from remote machine
 ```
 
 ## sublime
