@@ -34,7 +34,24 @@ sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
 
 ```
 
-# Package installation and settings
+## useful changes 
+ * click to minimize
+`gsettings set org.compiz.unityshell:/org/compiz/profiles/unity/plugins/unityshell/ launcher-minimize-window true`
+ * install unity tweak tool from ubuntu software
+   * unity tool --> workspaces --> additional --> focus mode --> mouse
+ * menu window not menu bar `system settings --> appearance --> behavior --> show menu for window in the windows title bar + menu always visible`
+ * power management `sudo apt install tlp tlp-rdw` `sudo tlp start`
+ * disable guess session `sudo sh -c "echo 'allow-guest=false' >> /usr/share/lightdm/lightdm.conf.d/50-ubuntu.conf"`
+ * disk space cleaner `sudo apt-get install bleachbit`
+ * remina
+```bash
+sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
+sudo apt-get update
+sudo apt-get install remmina remmina-plugin-rdp remmina-plugin-secret
+```
+ * idea
+ * texmaker
+ * aescrypt
 
 ## python
 ```bash
@@ -42,28 +59,27 @@ ls /usr/local/lib/python3.*/dist-packages
 
 sudo apt-get install -y python3-pip
 sudo apt-get install -y python-pip
-
-sudo apt-get install pyton3-pyperclip
-
-sudo pip3 install python-craigslist
+sudo apt-get install -y python3-tk
+sudo pip install --upgrade pip
+sudo pip3 install --upgrade pip
+sudo pip3 install pyperclip
+sudo pip3 install craigslist
 sudo pip3 install scapy-python3
-
 sudo pip3 install elasticsearch
 sudo pip3 install elasticsearch_dsl
-
 sudo pip3 install requests
 sudo pip3 install json
 sudo pip3 install click
-
-sudo apt-get install python3-numpy
-sudo apt-get install pyton3-matplotlib
-sudo apt-get install pyton3-scipy
-sudo apt-get install pyton3-sklearn
+sudo pip3 install numpy
+sudo pip3 install matplotlib
+sudo pip3 install scipy
+sudo pip3 install sklearn
 sudo pip3 install pymining
 sudo pip3 install PyWavelets
-sudp pip3 install quandl	# import financial indicator
+sudo pip3 install quandl	# import financial indicator
 sudo pip3 install pandas
 sudo pip3 install fbprophet	# facebook machine learning
+sudo pip3 install pygtk         # run matplotlib from remote machine
 ```
 
 ## sublime
@@ -115,7 +131,7 @@ git config --global credential.helper "cache --timeout=3600"
 #enable git push
 git config --global push.default matching
 git config --global user.name "amaskey"
-git config --global user.email "maskey.maskey@gmail.com"		
+git config --global user.email "maskey.maskey@gmail.com"	
 ```
 
 ## nodejs
