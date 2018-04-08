@@ -65,10 +65,11 @@
  * [object](py_object)
  * Libraries
    * [useful libs](py_lib_quick_peek)
-	* datetime, json, pyperclip, io
+	 * datetime, json, pyperclip, io
    * [numpy](py_lib_numpy)
    * [matplotlib](py_lib_matplotlib)
-   * [wavelets](py_wavelet)
+   * [wavelets](py_lib_wavelet)
+   * [pandas](py_lib_pandas)
  * Tutorial
    * [working with timeserier](py_tut_timeseries)
 
