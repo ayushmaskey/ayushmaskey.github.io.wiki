@@ -72,8 +72,9 @@
    * [pandas](py_lib_pandas)
  * Tutorial
    * [working with timeserier](py_tut_timeseries)
+   * [pydata2016 - basics](py_tut_pandas_pydata2016)
    * [pydata2017 - intro to data analytics pandas](py_tut_pandas_pydata2017)
-   * [pydata2016 - intro](py_tut_pandas_pydata2016)
+   * [scipy2016 - pandas time series intermediate](py_tut_pandas_scipy2016)
 
 ## Certified Ethical Hacker ##
  * [foot printing and reconnaissance](ceh_2_footprinting) 
