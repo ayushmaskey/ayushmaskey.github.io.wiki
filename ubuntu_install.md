@@ -43,6 +43,13 @@ sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
  * power management `sudo apt install tlp tlp-rdw` `sudo tlp start`
  * disable guess session `sudo sh -c "echo 'allow-guest=false' >> /usr/share/lightdm/lightdm.conf.d/50-ubuntu.conf"`
  * disk space cleaner `sudo apt-get install bleachbit`
+ * disable ipv6 `sudo vim /etc/sysctl.conf`
+   * add
+```bash
+	net.ipv6.conf.all.disable_ipv6 = 1
+	net.ipv6.conf.default.disable_ipv6 = 1
+	net.ipv6.conf.lo.disable_ipv6 = 1
+```
  * remina
 ```bash
 sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
