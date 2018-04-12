@@ -1,4 +1,4 @@
-#[time series - python intermediate](https://www.youtube.com/watch?v=JNfxr4BQrLk)
+# [time series - python intermediate](https://www.youtube.com/watch?v=JNfxr4BQrLk)
 
 
  * [basic](./jupyter/panda1_basics.ipynb)
