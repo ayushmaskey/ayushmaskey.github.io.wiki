@@ -8,22 +8,22 @@
 * uses dataframe to put data in easy to use format
 * SQL like - relational
 * fast read right from storage
-
-* dataframe --> many ways to create
-  * dataframe from dictionary
+     
+* **dataframe** --> many ways to create
+  * dataframe from dictionary     
 `df = pd.DataFrame( {'phone': ['123-1234', '321-4321', '321-4321'],'age': [12, 13, 14] }, 'index' = [name1, name2, name3] )`
   * dataframe from numpy array: 
-    * index--> row name 
-    * columns--> column name     
+    * index --> row name 
+    * columns --> column name     
 `df = pd.DataFrame(np.random.random(6,4), index=[index1, index2, index3, index4,index5,index6], columns=list('ABCD'))`
   * many more
-
-* series --> 1D set of data with an index
+     
+* **series** --> 1D set of data with an index
   * `s = pd.Series([1,2,3,np.nan,6,7])`
   * adding index later --> ` s.index = ['a','b','c','d','e']`
   * finding missing data `a.isnull()`
 
-* plotting
+* **plotting**
   * `s.plot()`  `df.plot()`
 
 * see portion of data in dataframe or series --> where in sql??
