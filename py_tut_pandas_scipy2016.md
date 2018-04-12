@@ -1,7 +1,7 @@
 # [time series - python intermediate](https://www.youtube.com/watch?v=JNfxr4BQrLk)
 
 
- * [basic](./jupyter/panda1_basics.ipynb)
+ * [basic](https://github.com/ayushmaskey/ayushmaskey.github.io/blob/master/jupyter/panda1_basics.ipynb)
 
 * **aggregation**
   * mean of grades by age --> `df.groupby('age').'grade'.mean()`
