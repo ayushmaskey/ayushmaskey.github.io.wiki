@@ -38,7 +38,6 @@ meteor create test
 mv test/ app
 cd app
 meteor npm install && meteor run
-5wV@PB1lF7!ZwCr$S1kJ
 
 
 
@@ -85,7 +84,7 @@ git branch		#show all branches
 git add --all		#all branches
 
 simonEngler
-keokilee
+keokilee  5wV@PB1lF7!ZwCr$S1kJ
 philipmjohnson
 Wv^L!InzIYOp76ZeuwF9S
 

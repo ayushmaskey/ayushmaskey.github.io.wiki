@@ -70,6 +70,7 @@
    * [matplotlib](py_lib_matplotlib)
    * [wavelets](py_lib_wavelet)
    * [pandas](py_lib_pandas)
+   * [pickle](py_lib_pickle)
  * Tutorial
    * [pydata2017 - intro to data analytics pandas](py_tut_pandas_pydata2017)
 

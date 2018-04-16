@@ -93,6 +93,8 @@ sudo pip3 install pygtk         # run matplotlib from remote machine
 sudo apt-get -y install ipython ipython-notebook
 sudo -H pip install jupyter
 jupyter notebook		#opens notebook in PWD
+sudo pip install pandas_datareader
+
 ```
 
 ## sublime
