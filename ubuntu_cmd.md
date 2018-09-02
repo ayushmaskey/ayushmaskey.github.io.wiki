@@ -10,6 +10,8 @@
  * [users groups and permissions](#users-groups-and-permissions)
  * [wget](#wget)
  * [tar](#tar)
+ * [zip](#zip)
+ * [gz](#gz)
  * [ssh with sublime](#ssh-with-sublime)
  * [VPN](#vpn)
  * [firewall](#firewall)
@@ -329,8 +331,17 @@ tar -xzvf fileName.tar.gz
 tar -tf fileName
  -t list
 ```
+
+## zip
 **unzip**
 ```unzip file.zip -d "dest_folder"```
+
+## gz
+**compress and remove original file**
+gzip access.log
+
+**uncompress and remove original .gz file**
+gunzip access.log.gz
 
 ## ssh with sublime
 **server side**
