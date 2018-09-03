@@ -15,6 +15,8 @@
  * [ssh with sublime](#ssh-with-sublime)
  * [VPN](#vpn)
  * [firewall](#firewall)
+ * [awk](#awk)
+ * [tcpdump](#tcpdump)
 
 ## maintenance
 ```
@@ -385,6 +387,109 @@ sudo pkill -SIGINT openconnect
 * allow `sudo ufw allow 443/tcp`
 * allow range `sudo ufw allow 6000:6010`
 * deny `sudo ufw deny 443`
+
+## [awk]
+[geeks for geeks](https://www.geeksforgeeks.org/awk-command-unixlinux-examples/) 
+[life hacker](https://www.lifewire.com/write-awk-commands-and-scripts-2200573)
+
+[YouTube](https://www.youtube.com/watch?v=u8RXKFTekqw)
+
+```bash
+# print every line - actions inside curly braces
+awk '{print}' shopping_list
+
+# find lines that have the string 'produce'
+awk '/produce/ {print}' shopping_list
+
+# $2 says second word of the line
+awk '/produce/ {print $2}' shopping_list
+
+# execute awk program --> fileName -f .awk --> input shopping_list file
+awk -f parse_groceries.awk shopping_list
+```
+
+## tcpdump
+
+```
+#tcp duump version
+tcpdump -h
+
+#interfaces
+sudo tcpdump -D
+  * any displays all interface
+  * lo is loopback
+
+# capture packets on all interfaces
+sudo tcpdump -i any
+
+# first 5 
+sudo tcpdump -i any -c 5
+
+# -c converts ip to hostname, -n reverses back to ip
+sudo tcpdump -i any -c 5 -n
+
+# first 29 bytes --> default and max 65525 
+sudo tcpdump -i any -c 5 -n -s29
+
+# tcp result
+time sourceIP destainationIP TcpFlags[ack(.)/syn(S)/rst(R)] seq win length
+
+- seq --> sequence num, relative num, only first one is real seq num
+- win -> window size, say 333, wscale =7 in handshake so real window size = 333 * 2^7
+- length
+
+# traffic on one direction in one tcp session
+sudo tcpdump -t any -c20 -n tcp and dst port 49952 -t
+
+# -S to turn off relative seq number
+sudo tcpdump -t any -c20 -n tcp and dst port 49952 -t -S
+
+# save capture files to capture.pcap
+sudo tcpdump -i any -w capture.pcap
+
+# -v verbose
+sudo tcpdump -i any -w capture.pcap -v
+
+# -c limit the size of capture 
+sudo tcpdump -i any -w capture.pcap -v -c20
+
+# read pcap file
+sudo tcpdump -n -r capture.pcap
+
+sudo tcpdump -n -r capture.pcap | less 
+
+# capture between certain host
+sudo tcpdump -i eth1 -n host 10.0.0.1 and host 10.0.0.3 -c5
+
+# on certain ports
+sudo tcpdump -i eth1 -n host  host 10.0.0.3 and port 80 -c5
+
+# complex query need to be inside "" coz () means something else in bash
+sudo tcpdump -i eth1 -n "host 10.0.0.1 and (port 80 or port 443)" -c5
+
+# traffic going out and not inside the network
+sudo tcpdump -i eth0 -n -c100 "src net 192.168.0.0/16 \
+and not dst net 192.168.0.0/16 and not dst net 10.0.0.0/8"
+
+# filters on mac address --> ether
+sudo tcpdump -i eth0 ether host 28:16:2e:1f:25:49
+
+# see mac address of responding host
+sudo tcpdump -i eth0 ether host 28:16:2e:1f:25:49 -e
+
+# look for ipv6
+sudo tcpdumo -i any ipv6
+
+#look for syn only
+sudo tcpdump -i any "tcp[tcpflags] \ 
+& tcp-syn != 0"
+
+# look for reset
+sudo tcpdump -i any "tcp[tcpflags] & tcp-rst != 0"
+
+# http data -A
+sudo tcpdump -i eth0 port 80 -c7 -A
+```
 
 ## remote login
 **__ Host machine settings __**
