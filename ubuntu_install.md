@@ -15,6 +15,8 @@
  * [sqlite3](#sqlite3)
  * [jekyll](#jekyll)
  * [pycharm](#pycharm)
+ * [atom](#atom)
+ * [jupyter](#jupyter)
  * [live reload](#live-reload)
  * [tftp server](#tftp-server)
  * [hamster stop watch](#hamster-stop-watch)
@@ -90,9 +92,6 @@ sudo pip3 install fbprophet	# facebook machine learning
 sudo pip3 install pygtk         # run matplotlib from remote machine
 
 
-sudo apt-get -y install ipython ipython-notebook
-sudo -H pip install jupyter
-jupyter notebook		#opens notebook in PWD
 sudo pip install pandas_datareader
 
 ```
@@ -238,6 +237,23 @@ bundle exenjekyll serve
 ```
 sudo add-apt-repository ppa:viktor-krivak/pycharm
 sudo apt-get update
+```
+
+## [atom](http://tipsonubuntu.com/2016/08/05/install-atom-text-editor-ubuntu-16-04/)
+```
+sudo add-apt-repository ppa:webupd8team/atom
+sudo apt update; sudo apt install atom
+
+## install package "autocomplete-python"
+## install package "platformio-ide-terminal"
+sudo apt remove --purge atom
+```
+
+## [jupyter]
+```
+sudo apt-get -y install ipython ipython-notebook
+sudo -H pip install jupyter
+jupyter notebook		#opens notebook in PWD
 ```
 
 ## live reload
