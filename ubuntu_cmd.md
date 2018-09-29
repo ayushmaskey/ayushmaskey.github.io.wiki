@@ -15,6 +15,7 @@
  * [ssh with sublime](#ssh-with-sublime)
  * [VPN](#vpn)
  * [firewall](#firewall)
+ * [cronjob](#cronjob)
  * [awk](#awk)
  * [tcpdump](#tcpdump)
 
@@ -387,6 +388,26 @@ sudo pkill -SIGINT openconnect
 * allow `sudo ufw allow 443/tcp`
 * allow range `sudo ufw allow 6000:6010`
 * deny `sudo ufw deny 443`
+
+
+## [cronjob](http://www.adminschoice.com/crontab-quick-reference)
+crontab is schedule of cron entries to be run at specific time
+```bash
+58 21 * 12 * cd /home/Documents/ && .run_this.py >> log_this.log > 2>&1
+(58 min, 9pm, * or all days of month, dec month, * or all days of week, directory, cmd, log,  )
+echo test 1> file.txt 		#stdout to file.txt
+echo test 2> file.txt		#stderr to file.txt
+& - redirect
+2>&1				#redirect stderr to stdout
+```
+
+
+```bash
+crontab -l		#list crontab
+crontab -e		#edit crontab
+crontab -r		#delete all crontab
+crontab elastic.cron	#replace 
+```
 
 ## [awk]
 [geeks for geeks](https://www.geeksforgeeks.org/awk-command-unixlinux-examples/) 
