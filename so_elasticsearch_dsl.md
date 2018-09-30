@@ -25,7 +25,7 @@ curl http://localhost:9200/_aliases?pretty=1
 # indices with health and size
 curl 'localhost:9200/_cat/indices?v'
 
-``
+```
 
  
 
