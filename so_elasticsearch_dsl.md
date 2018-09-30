@@ -12,7 +12,7 @@ References
 
 Table of content
 * [curl](#curl)
-* [Search API](#search_api)
+* [Search API](#Search_API)
 
 ## curl
 ```bash
