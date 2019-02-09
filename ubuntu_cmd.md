@@ -370,6 +370,10 @@ category --> connection --> SSH --> Tunnels
 source port: 52698
 Destination: localhost:52698
 remote and auto
+ADD
+Forwarded Ports: 
+R52698 localhost:52698
+Open
 ```
 
 **on server terminal**
