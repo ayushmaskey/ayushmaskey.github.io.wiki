@@ -188,6 +188,10 @@ cp dir/file1 . 								#copy file1 to current directory
 ```
 folder="weird"; file="_2019-02"; mv ./$folder/!($folder$file*) ./training_dataset/$folder/
 ```
+** move all file like**
+```
+folder="weird"; file="_2019-02"; mv ./$folder/$folder$file* ./testing_dataset/$folder/
+```
 **create new file**
 ```touch fileName.ext```
 **create and write**
