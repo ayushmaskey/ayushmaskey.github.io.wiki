@@ -90,9 +90,10 @@ sudo pip3 install pandas
 sudo pip3 install seaborn	# visualution/ works with pandas
 sudo pip3 install fbprophet	# facebook machine learning
 sudo pip3 install pygtk         # run matplotlib from remote machine
-
+sudo pip3 install converage	# ceverage test from coverage.py
 
 sudo pip install pandas_datareader
+sudo pip3 install pandasticsearch	#pandas for elastic search
 
 ```
 

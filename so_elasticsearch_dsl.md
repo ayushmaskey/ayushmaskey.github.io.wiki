@@ -13,6 +13,13 @@ References
 Table of content
 * [curl](#curl)
 * [Search API](#Search_API)
+* [Metric Aggregation](#Metric_Aggregtion)
+* [Bucket Aggregation](#Bucket_aggregation)
+  * [Adjacency Matrix Agg](#Adjacency_matrix)
+  * [Children Agg](#Children_matrix)
+  * [Composite Agg](#composite_agg)
+  * [Date Histogram Agg](#date_histogram_agg)
+  * [Date Range Agg](#date_range_agg)
 
 ## curl
 ```bash
@@ -34,7 +41,7 @@ curl 'localhost:9200/_cat/indices?v'
 
 ## [Search API]((https://www.tutorialspoint.com/elasticsearch/elasticsearch_basic_concepts.htm))
 
-```json
+```bash
 POST http://localhost:9200/index1, index2, index3/_search
 
 POST http://localhost:9200/_all/_search
@@ -65,4 +72,85 @@ GET http://localhost:9200/_all/_search/
   }
  }
 }
+```
+
+## [Metric Aggreagtion](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-metrics.html)
+```bash
+##syntax
+"aggregations": {
+  "<aggregation_name>": {
+    "<aggregation_type>": {
+      <aggregation_body>
+    }
+
+    [,"meta": { [<meta_data_body>] }]?
+    [,"aggregations": { [<sub_aggregation>]+ } ]?
+  }
+}
+
+##average fee of all schools
+POST http://localhost:9200/schools/_search
+{
+ "aggs":{
+   "avg_fees": {"avg": {"field": "fees}}
+ }
+}
+
+##Cardinality aggregation - distinct school name count
+POST http://localhost:9200/schools/_search
+{
+   "aggs":{
+      "distinct_name_count":{"cardinality":{"field":"name"}}
+   }
+}
+
+##Extended stats aggregation - count, min, max, sum, variance, std_dev etc of numeric field
+POST http://localhost:9200/schools/_search
+{
+   "aggs" : {
+      "fees_stats" : { "extended_stats" : { "field" : "fees" } }
+   }
+}
+
+##Max Aggregation - max fee
+POST http://localhost:9200/schools/_search
+{
+   "aggs" : {
+      "max_fees" : { "max" : { "field" : "fees" } }
+   }
+}
+```
+
+##[Bucket Aggregation](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket.html)
+>> similar to group by clause
+
+####[Adjacency matrix aggregation](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-adjacency-matrix-aggregation.html)
+>> returns adjacency matrix, new and may changing
+>> undirected weighted graph
+```bash
+GET emails/_search
+{
+  "size": 0,
+  "aggs" : {
+    "interactions" : {
+      "adjacency_matrix" : {
+        "filters" : {
+          "grpA" : { "terms" : { "accounts" : ["hillary", "sidney"] }},
+          "grpB" : { "terms" : { "accounts" : ["donald", "mitt"] }},
+          "grpC" : { "terms" : { "accounts" : ["vladimir", "nigel"] }}
+        }
+      }
+    }
+  }
+}
+
+```
+
+####[Children Agg](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-children-aggregation.html)
+>> dont understand what its for
+
+
+####[Composite Agg](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-composite-aggregation.html)
+```bash
+
 ```
