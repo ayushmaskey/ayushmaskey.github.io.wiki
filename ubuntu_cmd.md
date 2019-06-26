@@ -183,6 +183,15 @@ mv file1 file 2 							#file1 renamed to file2
 cp file1 file2 								#copy content of file1 to file2
 cp dir/file1 . 								#copy file1 to current directory
 ```
+
+**move all files not like**
+```
+folder="weird"; file="_2019-02"; mv ./$folder/!($folder$file*) ./training_dataset/$folder/
+```
+** move all file like**
+```
+folder="weird"; file="_2019-02"; mv ./$folder/$folder$file* ./testing_dataset/$folder/
+```
 **create new file**
 ```touch fileName.ext```
 **create and write**
@@ -370,6 +379,10 @@ category --> connection --> SSH --> Tunnels
 source port: 52698
 Destination: localhost:52698
 remote and auto
+ADD
+Forwarded Ports: 
+R52698 localhost:52698
+Open
 ```
 
 **on server terminal**
