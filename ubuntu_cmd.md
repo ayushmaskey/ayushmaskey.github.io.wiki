@@ -31,6 +31,15 @@ sudo ucaresystem-core
 sudo reboot
 sudo rm -rf /var/lib/apt/list/*
 
+#do not remove kernel
+uname -r
+#list of kernel
+dpkg --list | grep linux-image
+#remove rest
+sudo apt-get purge linux-image-X.X.X-X-generic
+
+sudo update-grub2
+
 grive
 
 #hold shift during restart to get to grub2
