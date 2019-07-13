@@ -8,7 +8,7 @@
  * [Ubuntu Commands](ubuntu_cmd)
 
 ## Git ##
- * [Git](git)
+ * [Git](git_cmd)
  * [Jekyll](jekyll_site)
  * [WOD](wodsetup)
 ## [Docker](docker)
