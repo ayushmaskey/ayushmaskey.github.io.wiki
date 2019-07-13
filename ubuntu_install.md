@@ -256,7 +256,7 @@ sudo apt update; sudo apt install atom
 sudo apt remove --purge atom
 ```
 
-## [jupyter]
+## [jupyter](https://jupyter.org/)
 ```bash
 sudo apt-get -y install ipython ipython-notebook
 sudo -H pip install jupyter
