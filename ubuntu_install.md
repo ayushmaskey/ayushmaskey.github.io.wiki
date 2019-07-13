@@ -37,11 +37,41 @@ sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
 ```
 
 ## useful changes
+
+### Unity
  * click to minimize
 `gsettings set org.compiz.unityshell:/org/compiz/profiles/unity/plugins/unityshell/ launcher-minimize-window true`
  * install unity tweak tool from ubuntu software
    * unity tool --> workspaces --> additional --> focus mode --> mouse
- * menu window not menu bar `system settings --> appearance --> behavior --> show menu for window in the windows title bar + menu always visible`
+ * menu window not menu bar
+ `system settings --> appearance --> behavior --> show menu for window in the windows title bar + menu always visible`
+
+### gnome3
+
+```bash
+ sudo apt-get install gnome-tweak-tool
+ sudo apt-get install dconf-editor
+```
+
+ * click to minimize `gsettings set org.gnome.shell.extensions.dash-to-dock click-action 'minimize' `
+
+ * decrease swap file usage
+ ```bash
+ #default 60
+ cat /proc/sys/vm/swapiness
+
+ gedit admin:///etc/sysctl.conf
+ #add in the end
+ vm.swapiness = 10
+ ```
+
+ * firewall, night mode
+
+ * focus follow mouse` gsettings set org.gnome.desktop.wm.preferences focus-mode 'mouse' `
+
+ * write cache: increase speed by store data in cache before writing
+ `search disk --> select HDD --> menu --> drive settings --> write cache --> enable`
+
  * power management `sudo apt install tlp tlp-rdw` `sudo tlp start`
  * disable guess session `sudo sh -c "echo 'allow-guest=false' >> /usr/share/lightdm/lightdm.conf.d/50-ubuntu.conf"`
  * disk space cleaner `sudo apt-get install bleachbit`
