@@ -48,6 +48,8 @@ git push
 git pull origin master
 git pull
 git pull https://github.com/ayushmaskey/ayushmaskey.github.io.git
+git pull https://github.com/ayushmaskey/ayushmaskey.github.io.wiki.git
+
 ```
 
 ## branch
