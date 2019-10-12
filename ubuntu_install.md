@@ -94,6 +94,7 @@ sudo apt-get install remmina remmina-plugin-rdp remmina-plugin-secret
  * aescrypt
 
 # second_screen 
+https://askubuntu.com/questions/829850/aoc-usb-monitor-support-with-linux/829870
 Download latest driver from DisplayLink
 ```bash
 sudo apt-get install dkms
