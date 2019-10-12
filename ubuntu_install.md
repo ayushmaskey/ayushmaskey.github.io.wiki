@@ -1,6 +1,7 @@
 # Table of content for linux commands
  * [back to ToC](./table_of_content.md)
  * [install and remove](#install-and-remove)
+ * [AOC Second Screen](#second_screen)
  * [python](#python)
  * [sublime](#sublime)
  * [grive](#grive)
@@ -91,6 +92,15 @@ sudo apt-get install remmina remmina-plugin-rdp remmina-plugin-secret
  * idea
  * texmaker
  * aescrypt
+
+# second_screen 
+Download latest driver from DisplayLink
+```bash
+sudo apt-get install dkms
+sudo ./displaylink-driver.XXX.run
+```
+-- reboot
+--> go to settings --> devices --> displays
 
 ## python
 ```bash
