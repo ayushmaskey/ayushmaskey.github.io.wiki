@@ -39,6 +39,8 @@ sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
 ### Openconnect
 sudo apt-get install openconnect
 sudo apt-get install network-manager-openconnect
+sudo apt-get install network-manager-openconnect-gnome
+
 ## useful changes
 
 ### Unity
