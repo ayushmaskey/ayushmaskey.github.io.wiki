@@ -36,6 +36,11 @@ sudo add-apt-repository ppa:<repository>  #webupd8team/sublime-text-3
 sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
 
 ```
+
+### Basics 
+```bash
+sudo apt install curl net-tools
+```
 ### Openconnect
 sudo apt-get install openconnect
 sudo apt-get install network-manager-openconnect
