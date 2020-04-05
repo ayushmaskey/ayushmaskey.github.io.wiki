@@ -41,6 +41,22 @@ sudo add-apt-repository -r  ppa:<repository>  #webupd8team/sublime-text-3
 ```bash
 sudo apt install curl net-tools
 ```
+
+### VSCode
+```bash
+sudo apt update
+sudo apt install software-properties-common apt-transport-https wget
+
+#import key
+wget -q https://packages.microsoft.com/keys/microsoft.asc -O- | sudo apt-key add -
+
+#enable vscode repository
+sudo add-apt-repository "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main"
+
+#install
+sudo apt update
+sudo apt install code
+```
 ### Openconnect
 sudo apt-get install openconnect
 sudo apt-get install network-manager-openconnect
