@@ -324,8 +324,7 @@ sudo apt remove --purge atom
 
 ## [jupyter](https://jupyter.org/)
 ```bash
-sudo apt-get -y install ipython ipython-notebook
-sudo -H pip install jupyter
+pip3 install jupyterlab
 jupyter notebook		#opens notebook in PWD
 ```
 
