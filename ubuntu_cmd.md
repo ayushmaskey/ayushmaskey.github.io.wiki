@@ -18,6 +18,28 @@
  * [cronjob](#cronjob)
  * [awk](#awk)
  * [tcpdump](#tcpdump)
+ * [jitsi](#jitsi)
+
+##jitsi
+```bash
+# download key
+wget https://download.jitsi.org/jitsi-key.gpg.key
+
+# check if key has been tampered --> get ID of the key
+gpg jitsi-key.gpg.key
+
+#verify id with third party
+gpg --search-keys dev@jitsi.org
+
+#find who signed the key and who trusts it
+gpg --list-sigs dev@jitsi.org
+
+#add key to keychain
+apt-key add jitsi-key.gpg.key
+
+#add repo to apt
+echo 'deb https://download.jitsi.org stable/' > /etc/apt/source.list.d/jitsi-stable.list
+```
 
 ## maintenance
 ```bash
