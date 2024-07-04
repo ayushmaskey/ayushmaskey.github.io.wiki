@@ -1,3 +1,4 @@
+https://books.goalkicker.com/PowerShellBook/PowerShellNotesForProfessionals.pdf 
 
 ###  host information
 ```  $host ```
