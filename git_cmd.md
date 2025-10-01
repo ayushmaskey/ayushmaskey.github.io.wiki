@@ -4,6 +4,10 @@
 * upload feature-branch to github
 * pull request to compare master with feature-branch
 
+## Fetch vs Pull
+* Fetch - see what is new in remote without affecting local branch
+* Pull - Update current local branch from remote 
+
 ## configure
 ```git
 git config --global user.name "amaskey"
