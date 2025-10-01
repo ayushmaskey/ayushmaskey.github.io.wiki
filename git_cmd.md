@@ -1,5 +1,9 @@
 # git
 
+## Pull Request
+* upload feature-branch to github
+* pull request to compare master with feature-branch
+
 ## configure
 ```git
 git config --global user.name "amaskey"
