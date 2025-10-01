@@ -1,5 +1,3 @@
-# git
-
 ## Pull Request for Code Review
 * upload feature-branch to github - git push origin feature-branch
 * pull request in github
