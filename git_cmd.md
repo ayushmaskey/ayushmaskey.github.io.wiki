@@ -2,7 +2,10 @@
 
 ## Pull Request for Code Review
 * upload feature-branch to github - git push origin feature-branch
-* pull request to compare master with feature-branch
+* pull request in github
+  * Create pull request 
+  * Careful with arrow when creating pull request with automatic merge
+  * Additional pull request as needed - simulate multiple people starting pull request.
 
 ## Fetch vs Pull
 * Fetch - see what is new in remote without affecting local branch
