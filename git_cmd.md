@@ -21,7 +21,7 @@ git add '*.txt
 git add .
 git add FILE/FOLDERNAME
 
-# add to remote repo with name origin
+# add to remote repo with alias "origin"
 git remote add origin https://github.com/ayushmaskey/test
 ```
 
@@ -35,6 +35,7 @@ git commit -m "message"
 git status
 git log
 git show
+git log --all --graph
 ```
 
 ## push
