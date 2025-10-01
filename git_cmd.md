@@ -6,7 +6,7 @@
   * Create pull request 
   * Careful with arrow when creating pull request with automatic merge
   * Additional pull request as needed - simulate multiple people starting pull request.
-  * Merge conflict as necessary
+* Review changes and Merge conflict as necessary
 
 ## Fetch vs Pull
 * Fetch - see what is new in remote without affecting local branch
